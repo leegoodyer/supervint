@@ -1,0 +1,110 @@
+{
+  "title": "Vinted Says Delivered but the Parcel Was Left Outside and Stolen — What Buyers Can Do",
+  "intro": "If your Vinted order was marked \"delivered\" because the courier left it on your doorstep, in a porch, by a bin, or with a neighbour — and it was gone when you got home — you can still get a full refund, but you must report it through \"I have an issue\" within 2 calendar days of Vinted's delivery notification. Do not press \"Everything is OK\", and do not wait for the courier to find it. Vinted's refund policy has a specific category for an order that was reportedly delivered but never received, and a delivery photo is not the automatic proof that support sometimes treats it as.",
+  "meta_description": "Vinted parcel marked delivered but left outside and stolen? You have 2 calendar days to open an \"order delivered but not received\" claim. The exact steps, what to write, and how to escalate when Vinted says its decision is final.",
+  "date_published": "2026-11-30",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Track the deals worth catching — before someone else does",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What \"delivered to a safe place\" actually means",
+      "paragraphs": [
+        "When a courier scans a parcel as delivered, Vinted's order screen moves to delivered with it. The scan does not tell you where the parcel went. Drivers use \"safe place\" to cover a doorstep, an open porch, a wheelie bin, a meter cupboard, a communal hallway, a neighbour, or a \"handed to resident\" entry made when nobody was home.",
+        "Buyers on r/vinted and r/vintedUK describe the same sequence repeatedly: a notification saying the parcel was left in a safe place, no indication which one, and nothing outside the door when they get home. One buyer searched the garden, greenhouse and bins after an InPost notification that only said \"your safe place\". Another came home to a busy main road to find the parcel on the front step, having never set a safe place at all.",
+        "This matters because Vinted's support team sees a delivered status and a photo, not your front door. In several threads buyers say Vinted released the money on the strength of a delivery photo, even when the photo showed the parcel in the wrong place — including one where a sign by the door asked for parcels to go in an enclosed porch and the photo showed them dumped outside it."
+      ]
+    },
+    {
+      "heading": "Why the delivery photo is weaker evidence than it looks",
+      "paragraphs": [
+        "A photo proves a courier put a parcel somewhere. It does not prove the parcel was at your address, that it was yours, that it was left safely, or that anyone received it. Buyers report photos of doorways they do not recognise, parcels balanced on bins, shots taken from the van with no door in frame, and sometimes no photo at all.",
+        "Do not argue about whether a photo counts as delivery in the abstract. Argue about the specific facts it establishes: the location, the instructions on your account, whether a signature was taken, and whether the scan's GPS matches your address. That is what a carrier investigation can confirm or contradict."
+      ]
+    },
+    {
+      "heading": "The 2-day window is the whole case",
+      "paragraphs": [
+        "Vinted's refund policy gives you 2 calendar days to report an issue, starting when Vinted notifies you that the order should have been delivered. Miss it and the order completes, the payment goes to the seller, and Vinted's policy states that refunds are no longer possible.",
+        "So the priority is not solving the theft — it is stopping the clock. Open the order, press \"I have an issue\", and choose the option for an order reportedly delivered but not received. That suspends the payment while Vinted reviews the claim. You do not need the carrier's final answer or the seller's agreement to open it; you need to open it inside the window and add evidence as it arrives.",
+        "If the loss is confirmed, the policy says you get a full refund covering the item price, Vinted fee, shipping you paid, sales tax and customs tax where applicable. Vinted warns the investigation may take several weeks, with your payment held while the order is suspended."
+      ]
+    },
+    {
+      "heading": "Do these checks before you write the claim",
+      "paragraphs": [
+        "Ask the seller for the full-resolution delivery photo if the app preview is cropped. Look at the door, house number, surface and background. If it is not your door, say so and describe what differs.",
+        "Check the carrier's own tracking page, not just Vinted, and screenshot the timestamp, photo, signature and any named safe place while it is live.",
+        "Ask your neighbours, including ones you do not know — couriers routinely leave parcels two or three doors down. Check communal areas, reception, bins, meter cupboards, behind fences and between hedges.",
+        "Write down what instructions were on your account. If you never set a safe place, say that. If you did and the courier ignored it, say what it was and where the photo shows the parcel instead. Photograph any door sign in context.",
+        "Check whether the parcel was addressed to you at all. A wrong-address delivery is a different, usually faster claim."
+      ]
+    },
+    {
+      "heading": "What to write in the Vinted claim",
+      "paragraphs": [
+        "Keep it short and factual. The claims that work give support something to check: what tracking says, what you actually found, what instructions were in place, what the photo shows, and what you have already done with the carrier.",
+        "For example: \"Tracking says delivered on [date] and the photo shows the parcel on the front step. I did not receive it and I have not set a safe place. I live on a busy road and the step is visible from the pavement. My neighbour has not taken it in. I have opened a carrier case, reference [number]. Please ask the carrier for the GPS location of the scan and whether a signature was taken.\"",
+        "Do not accuse the seller of theft. In most of these cases the seller did nothing wrong, and framing the claim against the delivery keeps them cooperating instead of disputing you. Attach the tracking screenshot, delivery photo, a daylight photo of your door, and the carrier reference. If doorbell or neighbour footage shows no delivery at the stated time, attach it and say exactly what it shows."
+      ]
+    },
+    {
+      "heading": "Open a separate case with the courier",
+      "paragraphs": [
+        "Vinted will usually say it is investigating with the shipping company. Speed that up by opening your own case and giving Vinted the reference. Use the carrier's tracking page, choose \"parcel not received\" or \"delivered but not found\", and ask for the proof of delivery: scan coordinates, photo, signature and driver's notes.",
+        "The courier may say the contract is with Vinted or the seller and refuse to deal with you. Ask anyway for the case to be logged, for a reference number, and for written confirmation of whether the driver followed the delivery instructions. A written statement that the parcel was left somewhere unsafe, or that no signature was obtained, is far more useful to Vinted than a paragraph of complaint. Pass it into the order conversation."
+      ]
+    },
+    {
+      "heading": "If Vinted closes the case with \"we've made our decision\"",
+      "paragraphs": [
+        "This is the most common dead end in the threads, but it is not the end of the process. Reply inside the same order conversation, ask for escalation to a supervisor, and name the specific evidence you want reviewed: the GPS mismatch, the ignored instruction, the carrier reference, the missing signature.",
+        "Vinted's \"Contacts for dispute resolution\" page lists legal@vinted.co.uk for specific legal or regulatory issues the normal form cannot handle, and lists the Centre for Effective Dispute Resolution as an external route if you are dissatisfied with the outcome. Use those after a written final decision, with the order number, dates and evidence rather than just the story.",
+        "A chargeback through your bank is the last resort. Vinted's dispute page asks buyers to contact Vinted first and avoid a payment dispute, and a chargeback can lead to your account being restricted while it is investigated. But it exists, and buyers do use it when a genuine non-delivery claim has been closed. Keep every screenshot first.",
+        "One legal note, because it comes up in every comment section: if you bought from a business seller, UK consumer law puts the risk on the trader until the goods are in your physical possession. If you bought from a private seller, that statutory protection does not apply — which is exactly why Vinted's own refund process is the route that matters."
+      ]
+    },
+    {
+      "heading": "If you are the seller and the buyer says it was stolen",
+      "paragraphs": [
+        "Do not refund outside the platform, and do not ask the buyer to mark the order as delivered so you get paid. That removes their protection, inflames the dispute, and does not protect you — Vinted can still reverse the payment.",
+        "Upload proof of postage and tracking, respond to Vinted's request within the deadline, and let the investigation run. Keep the receipt with the weight and drop-off scan. If the parcel went through integrated shipping and the carrier confirms the loss, the buyer is refunded; whether you are compensated depends on the carrier claim, so pursue that separately. If the buyer's story keeps changing, save the messages — inconsistent claims are the main thing that resolves a suspended order in the seller's favour."
+      ]
+    },
+    {
+      "heading": "How to make the next delivery harder to steal",
+      "paragraphs": [
+        "Choose a pick-up point or locker where you can. A parcel that needs a code cannot be left on a step, though lockers can be full or faulty, so check the notification the day it arrives.",
+        "If you use home delivery, set explicit instructions with the carrier — not just in the Vinted app — and be specific: \"leave in the porch, do not leave on the step, do not leave with a neighbour\". A safe place you never set is not one the courier can rely on, and an instruction that was ignored is evidence. Photograph your doorstep and signage once in daylight and keep it."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Vinted says my parcel was delivered but it was left outside and stolen. Am I covered?",
+      "answer": "Yes, if you report it in time. Vinted's refund policy has a specific category for an order reportedly delivered but never received. Press \"I have an issue\" within 2 calendar days of the delivery notification, add the tracking and delivery photo, and the payment is suspended while Vinted investigates with the carrier."
+    },
+    {
+      "question": "The delivery photo shows the parcel outside my door. Does that count as proof I received it?",
+      "answer": "Vinted often treats a delivery photo as proof, but it only shows where the courier put the parcel. If it shows an exposed doorstep, the wrong door, or somewhere you never authorised, say that specifically and ask Vinted to obtain the scan's GPS location and whether a signature was taken."
+    },
+    {
+      "question": "What if the order has already completed and the seller has been paid?",
+      "answer": "Vinted's policy says refunds are no longer possible once an order completes or the 2-day window passes. You can still ask for escalation in the order conversation, contact legal@vinted.co.uk about a specific legal or regulatory issue, use the external dispute resolution route listed on Vinted's dispute page, or ask your bank about a chargeback as a last resort."
+    },
+    {
+      "question": "The courier left it with a neighbour and I do not know which one. What now?",
+      "answer": "Report it as not received rather than waiting to find the neighbour. Ask the carrier for the delivery notes, which usually record the house number used, and check immediate neighbours first. If the parcel is not produced, keep the claim open and give Vinted the carrier reference."
+    },
+    {
+      "question": "Will the seller lose their money because of this?",
+      "answer": "Not automatically. Vinted suspends the order and investigates with the shipping company; if the loss is confirmed, the buyer is refunded. Whether the seller is compensated depends on the carrier claim, and sellers describe waiting out a suspended order rather than losing the sale outright."
+    },
+    {
+      "question": "How long does a Vinted non-delivery investigation take?",
+      "answer": "Vinted says the investigation with the shipping company may take several weeks. Your payment stays held while the order is suspended, so the deadline that matters is the 2-day window to open the claim, not the length of the investigation."
+    }
+  ]
+}
