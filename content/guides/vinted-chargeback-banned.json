@@ -1,0 +1,95 @@
+{
+  "title": "Vinted Banned Me for a Chargeback — Will Cancelling the Dispute Get My Account Back?",
+  "intro": "Vinted can restrict your account if you open a chargeback with your bank or card provider without contacting Vinted first — its own chargeback help page says so. But the same page says you still have the right to dispute a payment with your provider, and that each case is reviewed individually rather than banned automatically. What people report is a block or a warning, followed by a request to cancel the dispute. Cancelling does not reliably get the account back, and once you cancel you have given up the bank route too, so the order you do things in matters most.",
+  "meta_description": "Vinted restricted your account after a chargeback? What Vinted's own chargeback policy actually says, whether cancelling the dispute restores your account, and how to protect your money either way.",
+  "date_published": "2026-12-04",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Tired of gambling on listings? Get alerted the moment genuine items are posted",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What Vinted's own chargeback page actually says",
+      "paragraphs": [
+        "This is the part almost nobody reads before opening a dispute, and it decides how bad the next few weeks get. Vinted's help article \"Chargebacks for Vinted purchases\" says buyers can request a chargeback, then puts an important warning above everything else: contact Vinted first, because they can often review the issue and find a solution faster.",
+        "It then states the consequence plainly: you still have the right to raise a dispute with your payment provider, but if you open one outside Vinted before contacting them, your account may be restricted as per the Terms and Conditions. The next line is the one people miss — \"We review each case individually before taking any action.\"",
+        "So it is not \"chargeback equals automatic ban\". It is \"chargeback without going through Vinted first can get you restricted, and they look at it case by case\" — a review outcome, not a switch you can flip back. Vinted's dispute-resolution page repeats the order: contact Vinted first, avoid opening disputes with your payment provider."
+      ]
+    },
+    {
+      "heading": "Why people get blocked even when they think they followed the rules",
+      "paragraphs": [
+        "The threads follow a repeating shape. Someone buys an item, it turns out to be fake, damaged or not as described, they report it, and the case goes against them. Or they miss the two-business-day window and the payment is released before they realise there is a problem. The bank then feels like the only route left. Then the account gets restricted.",
+        "In one recent thread a buyer paid for a laptop that stopped working a few weeks in, reported it late, and was told no refund was possible, so disputed the card payment. The account was blocked for \"more disputes over purchases made\" — despite it being the first and only dispute. In another, a buyer returned a counterfeit dress, the seller claimed it arrived damaged, Vinted closed the case, and the buyer charged back. The message asked them to close the dispute and warned that Vinted reserves the right to block the account if it receives more disputes.",
+        "That warning is not a final decision: it implies the block is discretionary and can depend on how many disputes exist. Others are told they had \"too many chargebacks\" without being shown which rule they broke. And the action often lands before a human reads the context — chargebacks arrive from the payment provider as notifications."
+      ]
+    },
+    {
+      "heading": "The version nobody expects: the seller gets blocked for the buyer's chargeback",
+      "paragraphs": [
+        "Chargeback restrictions do not only hit the person who filed. In one documented case a seller noticed an unexplained pending balance, asked support where it came from, and was told it related to an order cancelled months earlier when the carrier refused to deliver it. Shortly afterwards their account was blocked because of a dispute they had not filed. Support explained the refund had been issued but never reached the buyer, because the buyer's account had itself been banned — so the buyer was charging back, and the seller was asked to contact them and ask them to cancel.",
+        "The seller lost access to their listings and pending balance over a refund Vinted issued, to a buyer Vinted had already banned, on an order the carrier refused to deliver. They controlled none of it — which is why \"just avoid chargebacks\" is useless advice.",
+        "If you are in this position, send support the order timeline, cancellation reason, refund record and proof the buyer's account is banned, in one message with a dated chronology."
+      ]
+    },
+    {
+      "heading": "Will cancelling the chargeback restore your account?",
+      "paragraphs": [
+        "Users report being asked to cancel and being left to infer that the account will come back. Users also report that it does not. One buyer supplied the identification and screenshots Vinted asked for after the dispute was resolved and was still refused reinstatement, with no explanation beyond \"too many chargebacks\". Others describe the opposite: a warning rather than a ban, with the account left open because the amounts were small.",
+        "There is no published rule saying a cancelled chargeback restores an account, and no reliable pattern in the threads that says it does. The asymmetry is the consistent part: once you cancel, the bank process stops and you lose the only mechanism actually returning your money, while Vinted's side stays discretionary. Long-standing commenters put it bluntly — do not cancel, because the account is unlikely to be reinstated anyway and you will have given up the refund too.",
+        "That does not mean ignore the request. Do not cancel on a promise that is not in writing: ask Vinted to confirm what will happen to the account and the payment once the dispute is closed. A refusal to put it in writing is your answer."
+      ]
+    },
+    {
+      "heading": "The order that gives you the best chance — before you charge back",
+      "paragraphs": [
+        "Report inside the app first, inside the deadline. Vinted's chargeback page states that buyers have two business days from the delivery date to press \"I have an issue\" in the order. Miss it and the payment is automatically released to the seller, and Vinted says it can no longer issue a refund.",
+        "If you are past it, contact support anyway before touching your bank, and say you are contacting them first as their chargeback page asks. Put the order number, dates, fault and the outcome you want in one message, with photographs attached. An agent reading a clean chronology has something to escalate; an agent reading a rant has a template.",
+        "If you paid by credit card for an item over £100, Section 75 of the Consumer Credit Act 1974 can make the card issuer jointly liable — a statutory right, not a scheme favour. Debit card chargebacks run on the card scheme's rules and the bank decides. Neither needs Vinted's permission. Before filing, assemble the order confirmation, the listing, your messages with the seller, Vinted's final decision, photographs of what arrived, and the tracking."
+      ]
+    },
+    {
+      "heading": "If your account is already restricted",
+      "paragraphs": [
+        "Screenshot everything before you lose access: the order, messages, support thread, balance and restriction notice. Reply in the existing thread rather than opening new ones — state the facts, ask which specific term was breached, and ask for a human review. If the answer is a template, ask for the complaint to be escalated. Vinted's dispute-resolution page lists legal@vinted.co.uk for legal or regulatory issues, and the Centre for Effective Dispute Resolution as the external route.",
+        "If the problem is money rather than access — a missing withdrawal, or a transaction in your Vinted Balance you do not recognise — Vinted Pay runs a separate complaints process: acknowledgement within five business days, a final response within fifteen, then the Financial Ombudsman within six months. Its scope excludes account blocks for community rule violations, so it is a route for the payment side, not a way to overturn a ban.",
+        "If your balance is trapped, our guide to getting money out of a banned Vinted account covers the appeal, letter before action and small claims route."
+      ]
+    },
+    {
+      "heading": "What not to do",
+      "paragraphs": [
+        "Do not open a second account. Vinted allows one per person, and ban evasion is one of the things its systems are built to catch — people report the replacement being closed quickly.",
+        "Do not cancel a chargeback purely because a message threatens a block, unless you have weighed what you are giving up. And do not assume a restriction is permanent: some people report warnings that never became bans.",
+        "Finally, do not treat the chargeback as a substitute for reporting the problem. The two-business-day window decides most of these cases. Report early, keep the evidence, and use the bank route when the platform route has genuinely failed."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Vinted ban you for doing a chargeback?",
+      "answer": "Not automatically, according to Vinted's own chargeback help page. It says you still have the right to dispute a payment with your provider, but if you open a dispute outside Vinted before contacting them, your account may be restricted, and each case is reviewed individually before action is taken. In practice users report both blocks and warnings, so the outcome is not guaranteed either way."
+    },
+    {
+      "question": "Will Vinted unban me if I cancel the chargeback?",
+      "answer": "There is no published rule that says cancelling restores an account, and users report it not happening even after supplying the documents Vinted asked for. If you are asked to cancel, ask Vinted to confirm in writing what will happen to your account and the payment once the dispute is closed. Once you cancel, the bank process stops and you cannot restart the same dispute."
+    },
+    {
+      "question": "Can Vinted keep my balance if my account is restricted over a chargeback?",
+      "answer": "Sellers report balances being held or drained into refunds after a restriction, particularly where a buyer has been refunded. Only funds from completed orders are withdrawable in normal circumstances, so separate your available balance from anything tied to in-transit orders. The escalation routes for trapped money are the appeal, a written demand to Vinted's legal address, a letter before action, and small claims."
+    },
+    {
+      "question": "My buyer did a chargeback and now my seller account is blocked — is that normal?",
+      "answer": "It happens, and it is the most frustrating version of this problem because you did nothing. Sellers report being blocked after a buyer charged back an order Vinted had already cancelled and refunded, then being asked to contact the buyer to cancel the dispute. Send support the order timeline, cancellation reason, refund record and proof of the buyer's account status in one message."
+    },
+    {
+      "question": "Is a chargeback the same as Section 75?",
+      "answer": "No. Section 75 of the Consumer Credit Act 1974 is a statutory right that can make a credit card issuer jointly liable for a purchase over £100. A chargeback is a card-scheme process, usually used for debit cards or where Section 75 does not apply. Both are raised with your bank or card provider, not with Vinted, and both can lead to your Vinted account being restricted."
+    },
+    {
+      "question": "How long do I have to report a problem on Vinted before I lose the right to a refund?",
+      "answer": "Vinted's chargeback page states that buyers have two business days from the delivery date to press \"I have an issue\" in the order. If that deadline passes, the payment is automatically released to the seller and Vinted says it can no longer issue a refund. Pro seller orders can follow a separate review process."
+    }
+  ]
+}
