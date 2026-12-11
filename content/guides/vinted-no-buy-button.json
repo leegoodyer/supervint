@@ -1,0 +1,116 @@
+{
+  "title": "No Buy Button on Vinted? Why You Can't Buy an Item (and What Actually Works)",
+  "intro": "The Buy button on Vinted disappears for a handful of specific reasons, and almost none of them are a fault with your phone. Vinted's own help pages say the \"Buy now\" button is unavailable on listings with custom or no shipping options. Beyond that, it goes missing when there is no delivery route between you and the seller, when an international listing does not qualify for cross-border post, when a bundle or accepted offer has broken, when the seller's account is restricted, or when the app has glitched. Each one has a different fix — and two have workarounds that let you check out anyway.",
+  "meta_description": "No Buy button on Vinted? Vinted says it disappears on listings with custom or no shipping options — plus the route, cross-border weight and category rules, bundle glitches, and the workarounds that still let you buy.",
+  "date_published": "2026-12-11",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "The three shapes this problem takes",
+      "paragraphs": [
+        "It is either one listing where only \"Ask seller\" and \"Make bundle\" appear, or every listing missing \"Buy now\" and \"Make an offer\" at once, usually from one morning onwards with reinstalling doing nothing, or a bundle the seller has already accepted where the items still look available but the button never shows. Sellers get the mirror image: buyers message to say there is no buy button on a listing the seller can see perfectly.",
+        "Vinted treats these as different failures even when the screen looks identical, which is why advice that fixes one does nothing for another."
+      ]
+    },
+    {
+      "heading": "First test: one listing, or every listing?",
+      "paragraphs": [
+        "Open three or four listings from different sellers. If those still show a Buy button, the problem is attached to that listing, that seller, or the route between you. If nothing anywhere can be bought, it sits on your account or in the app, and messaging sellers will not change it."
+      ]
+    },
+    {
+      "heading": "Vinted's own explanation: custom or no shipping options",
+      "paragraphs": [
+        "Vinted states it directly on its shipping pages for both buyers and sellers: \"Due to a technical issue, the 'Buy now' button is unavailable for listings with custom or no shipping options.\" That is the platform admitting the button is suppressed by the listing's postage setup.",
+        "Custom shipping exists for items too big or heavy for the standard integrated couriers. When a seller uses it, the listing can still be seen and favourited, but the Buy button is gone — and the same applies when a listing has no shipping option attached at all.",
+        "Vinted's recommended fix is for the seller to edit the listing and choose a different package size so an integrated courier becomes available. That is not possible for every item: its guidance notes that for perfumes and hand and nail care, a different package size cannot be selected. Those stay unbuyable, which is why cosmetics and fragrance buyers hit this most.",
+        "The seller's route is Profile → Settings → Postage, then \"From your address\" or \"From a drop-off point\" under \"Shipping as a seller\". Vinted also says a disabled option can still appear at checkout when it is the only way a buyer can complete a purchase, so one switched-off courier is less often the cause than the threads suggest. Custom shipping is the one that genuinely removes the button."
+      ]
+    },
+    {
+      "heading": "There is no delivery route between you and that seller",
+      "paragraphs": [
+        "Vinted confirms that a seller's shipping options are determined by their location, and buyers only get providers that can serve them — so the button vanishes when no single courier exists on both ends of the journey.",
+        "The version that repeats most is a location where only one carrier works. Buyers in parts of the UK, Northern Ireland and the Channel Islands describe having only Royal Mail available, and one linked a missing button to a postcode the app would not accept in postage settings. Internationally, Vinted lists USPS or SpeedX as the options between the US and UK, so a US seller with only domestic couriers enabled leaves a UK buyer no route. Ask which providers are on and where they ship from, then check your own Settings → Postage and address."
+      ]
+    },
+    {
+      "heading": "It is a cross-border listing that cannot be bought",
+      "paragraphs": [
+        "Vinted is gradually connecting the UK with the US and Australia, and its international sales page is blunt about the side effect: members included in the connection see domestic and international items, and \"currently, there is no option to disable or filter out international listings.\" UK buyers are therefore shown US listings they are not allowed to buy, with only \"Ask seller\" on the page.",
+        "The blocking rules are specific and mostly invisible until the button fails. Between the UK and the US, only items weighing 2kg or less can be traded, and US-to-UK items and bundles must be under £120 excluding fees, shipping and import VAT. Entire categories are excluded across that border even though they are legal domestically: children's products and toys, cosmetics, jewellery and watches, electronics, power tools, protective glasses and laser products, and medical clothing. Perfumes, aerosols, food, alcohol, supplements and medicines are banned by the carriers.",
+        "International purchases also cannot be made using Vinted Balance, though card, Apple Pay and Google Pay work. So if the seller's country differs and the item is heavy, valuable, or in one of those categories, no setting change will help — that listing is browsable but not buyable by design. It is why \"I can't buy any cosmetics\" and \"most US listings only show Ask seller\" are the same complaint."
+      ]
+    },
+    {
+      "heading": "Bundles and accepted offers that break the button",
+      "paragraphs": [
+        "A recurring version: a buyer builds a bundle, the seller accepts the offer, and no Buy button appears anywhere even though the individual items still show as available. Buyers report that creating a fresh bundle at full price brings the button straight back — proof the items are fine and the accepted offer is the stuck part. Another variant appears right after a seller confirms the parcel size on a bundle: the page tells you to click Buy, and there is nothing to click.",
+        "Sellers in those threads report the button returning once they added more shipping options; buyers report it returning on its own after a few hours. If you are the seller, edit the listing so a standard parcel size and at least two couriers are attached and ask the buyer to retry."
+      ]
+    },
+    {
+      "heading": "The workarounds that let you buy anyway",
+      "paragraphs": [
+        "When the app is the problem, three routes keep working and come up repeatedly in buyer threads:",
+        "1. Press \"Ask seller\" and open the conversation. The \"Buy now\" button sits at the top of the message thread — several Android users say this is the only place they can buy while the listing page is broken.",
+        "2. Build a bundle containing one item and check out through the bundle flow.",
+        "3. Open the same listing in a browser instead of the app, or on a second device. One buyer could not buy anything on Android while the identical account worked on an iPad.",
+        "If none work, update the app and report the listing through the Help Centre with a screenshot of exactly what you see. A screenshot is what turns \"the button is missing\" into something an agent can act on."
+      ]
+    },
+    {
+      "heading": "When the cause is the seller's account, not the listing",
+      "paragraphs": [
+        "A seller who has blocked you cannot sell to you, so the listing shows no Buy button. Neither can a seller whose account is restricted, suspended, or waiting on identity verification that is pausing their payments. Buyers describe exactly that pattern: refused on one seller only while everyone else works, with the seller later admitting Vinted had asked them to verify.",
+        "If other sellers' items buy fine and the seller insists their postage settings are complete, ask whether their account is under review or pending verification. They can see a banner you cannot, and there is nothing to fix at your end. If the button is there and only the payment fails, that is a different fault — usually verification or a pending payment holding the listing."
+      ]
+    },
+    {
+      "heading": "The order to work through it",
+      "paragraphs": [
+        "1. Check whether one listing or all of them are affected.",
+        "2. Open the listing in a browser and try the \"Ask seller\" conversation, where the Buy now button usually still lives.",
+        "3. Check the seller's country. If it is not yours, run the item against the weight, value and category limits first.",
+        "4. Ask which couriers they have enabled and where they ship from; check your own postage settings and address too.",
+        "5. If nothing on the app can be bought at all, update, try another device, then report it with a screenshot. If it is one seller only, ask whether their account is restricted or pending verification."
+      ]
+    },
+    {
+      "heading": "Do not let the missing button push you off the platform",
+      "paragraphs": [
+        "The missing button is exactly where off-platform payment offers appear. If a seller suggests a bank transfer or payment app because \"the Vinted button is broken\", the purchase stops being protected: Vinted's buying-safety guidance is to start every conversation with \"Ask seller\" and keep it inside the platform. There is no Buyer Protection and no refund route on money sent outside it."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is there no Buy button on Vinted?",
+      "answer": "Vinted says the \"Buy now\" button is unavailable on listings with custom or no shipping options. The other causes are no delivery route between you and the seller, an international listing that fails the cross-border weight, value or category rules, a bundle or accepted offer in a broken state, a restricted or unverified seller account, or an app glitch. Checking whether one listing is affected or all of them tells you which group you are in."
+    },
+    {
+      "question": "Why can I only see \"Ask seller\" and \"Make bundle\"?",
+      "answer": "That is what a listing looks like when Vinted has suppressed the Buy button — most often a listing with custom or no shipping options, which Vinted explicitly says blocks \"Buy now\". It also happens on international listings that cannot be shipped to you. Messaging the seller costs nothing and the Buy button is usually still available at the top of that conversation."
+    },
+    {
+      "question": "Why can't I buy from US sellers on Vinted UK?",
+      "answer": "Because not every international listing qualifies. Between the UK and US, only items weighing 2kg or less can be traded, US-to-UK sales must be under £120 excluding fees, shipping and import VAT, and whole categories are excluded across that border — including cosmetics, jewellery and watches, electronics, power tools, children's products and toys. Vinted Balance cannot be used for international purchases either."
+    },
+    {
+      "question": "The seller accepted my offer but there is still no Buy button — what now?",
+      "answer": "Try rebuilding the bundle at full price, which buyers report restores the button immediately, and ask the seller to check that a standard parcel size and at least two couriers are attached. If it is a single item, the Ask seller conversation usually carries its own Buy now button. Offers do not last forever, so do not wait days before trying these."
+    },
+    {
+      "question": "Can I disable or filter out international listings on Vinted?",
+      "answer": "No. Vinted's international sales page states that members included in the UK–US and UK–Australia connection see both domestic and international items, and that there is currently no option to disable or filter out international listings. The advice Vinted gives instead is to check the seller's country and reviews on their profile before making an offer or purchase."
+    },
+    {
+      "question": "Does a missing Buy button mean I have been blocked?",
+      "answer": "Not on its own. A block does remove the button, but so do shipping settings, international rules and app glitches. Test a few other sellers' listings: if they buy normally, the problem is specific to that listing or that seller. Asking them whether their account is restricted or pending verification is quicker than guessing."
+    }
+  ]
+}
