@@ -31,12 +31,13 @@ export async function POST(request) {
   try { body = await request.json(); } catch { body = {}; }
 
   const clientId = typeof body?.clientId === 'string' ? body.clientId.slice(0, 64) : 'unknown';
+  const version   = typeof body?.version === 'string' ? body.version.slice(0, 20) : null;
   const found     = Number(body?.found) || 0;
   const harvested = Number(body?.harvested) || 0;
   const skipped   = Number(body?.skipped) || 0;
   const error     = typeof body?.error === 'string' ? body.error.slice(0, 200) : '';
 
-  const entry = { clientId, found, harvested, skipped, error, ts: Date.now() };
+  const entry = { clientId, ...(version ? { version } : {}), found, harvested, skipped, error, ts: Date.now() };
   // Timestamp-sortable key; clientId suffix prevents a collision if two
   // clients report in the same millisecond.
   const key = `${PREFIX}${entry.ts}:${clientId}`;
