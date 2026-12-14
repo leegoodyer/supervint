@@ -1,0 +1,107 @@
+{
+  "title": "Vinted Won't Let Me Report an Item — \"Something Went Wrong\" Error Explained",
+  "intro": "If the report button will not submit, you are almost certainly hitting an app-side bug, not an account restriction. The most common form is a red error reading \"each complaint order item must have item id present\" (sometimes shown as \"each complaint_order_item must have item_id present\") the instant you press send on an \"I have an issue\" report. Others see a generic \"Something went wrong\" pop-up, or \"We are unable to process your request at this time\". The report has not been filed and the clock is still running: Vinted gives you 2 calendar days from the notification that your order should have arrived to raise an issue. The fix that works for most people is to stop trying in the app and file it in a desktop browser instead — the same account, the same order, a different client.",
+  "meta_description": "Vinted won't let you report an item? The \"each complaint order item must have item id present\" and \"something went wrong\" errors are an app bug. Here is the browser workaround, what to do inside the 2-day refund window, and what to do if it has already passed.",
+  "date_published": "2026-12-14",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What the error actually means",
+      "paragraphs": [
+        "The message \"each complaint order item must have item id present\" is an internal validation code from Vinted's own back end, not something addressed to you. It means the app built your report without attaching the identifier of the order item it is complaining about, so the server rejects the whole thing. Nothing about it suggests your account is restricted, your order is ineligible, or you have done something wrong.",
+        "That is why the same request can fail ten times in the app and succeed first time on a laptop. The report payload is assembled differently by the mobile client than by the website, and the broken client is usually the mobile one. Reports of this error go back years and it reappears in waves after app releases, across multiple countries — German-language users see the identical string in English, because it is a system code rather than a translated message.",
+        "The generic \"Something went wrong\" variant looks different but behaves the same way: you tap the final confirm button, the app flashes an error, and no report appears in the order conversation. Treat it identically until proven otherwise."
+      ]
+    },
+    {
+      "heading": "Fix 1: file the report in a browser, not the app",
+      "paragraphs": [
+        "This is the fastest route and the one most consistently reported as working. Open a desktop or laptop browser, log in to vinted.co.uk with the same account, go to your orders, open the order in question and press \"I have an issue\" from the conversation screen. Complete the same steps there and submit.",
+        "Several people reporting the error found the browser route went through on the first attempt while the app kept failing on the same order, on the same day, from the same phone. The mobile browser can behave differently from the app too, which is worth one attempt before you start changing settings on your phone."
+      ]
+    },
+    {
+      "heading": "Fix 2: force a clean session on the app",
+      "paragraphs": [
+        "In the order that is most likely to work and least likely to cost you anything:",
+        "Log out of the app completely, force-close it (not just send it to the background), reopen it, and log back in. That alone has resolved the error for multiple users.",
+        "If that fails, clear the app's cache and data from your phone's settings, then log back in. On iOS this generally means offloading or deleting and reinstalling the app; on Android, clearing storage from the app info screen.",
+        "If it still fails, uninstall Vinted entirely, restart the phone, and reinstall. Some users only got relief at this step.",
+        "Once you are back in, try again immediately — do not wait. Your 2-day window is running the whole time."
+      ]
+    },
+    {
+      "heading": "Do not hammer the button — you will get rate-limited",
+      "paragraphs": [
+        "The instinct when a submit button fails is to press it again and again. On Vinted that has a side effect: users who retried a failing report several times in quick succession started getting a different, worse error telling them they had exceeded the number of allowed requests. At that point the platform is throttling you for sending repeated identical requests, and no amount of retrying from the same device will get through — you have to wait it out.",
+        "Practical rule: try twice in the app, once in the browser, then stop and switch tactics. If you are already throttled, leave it a few hours and file from a browser on a different device.",
+        "One thing to know while you are locked out: if your report never lands, the order does not sit and wait for you. Vinted's refund policy is explicit that if you do not report an issue in time, or if you press \"Everything is OK\", the order completes automatically and your payment is released to the seller. The bug does not pause that."
+      ]
+    },
+    {
+      "heading": "If the app is unusable, go in through the Help Centre",
+      "paragraphs": [
+        "You are not limited to the report flow inside the order conversation. Open the Help Centre — in the app under Profile, or vinted.co.uk/help in a browser — search for a help article close to your problem, and read to the bottom of it. A \"Contact us\" option appears at the end of the article body, and that opens the support form without requiring you to start from an order.",
+        "Use that form to report the failure itself, not just the original problem. What makes it actionable:",
+        "The exact error text, copied verbatim.",
+        "A screenshot of the error on the same screen as the order, so the order reference is visible.",
+        "The date and time you attempted it, and how many attempts, on which device and in which client (app or browser), plus a one-line statement of what you are trying to report.",
+        "Ask explicitly for the report to be logged against the order on your behalf, because the in-app route is failing. General support channels have never been fast — plan for days, not hours, and assume the order will complete in the meantime unless something is done."
+      ]
+    },
+    {
+      "heading": "If your 2 days have already run out",
+      "paragraphs": [
+        "This is the genuinely bad outcome, and it is the reason this error matters more than a typical glitch. Once the refund request window closes, the payment is released and the standard refund route is gone. What is left is negotiation and escalation, in that order.",
+        "Message the seller directly and explain what happened, with your evidence attached. A seller who is not a scammer will often agree to a return or a partial refund off their own bat, because it costs them little and the transaction is already settled. A seller who was already refusing will not start now.",
+        "If the seller will not engage, escalate rather than argue. Vinted's dispute-resolution page lists legal@vinted.co.uk for specific legal or regulatory issues that the normal form cannot handle, and names the Centre for Effective Dispute Resolution as the external dispute body if you are dissatisfied with the outcome. Both are listed on help/1253. Use those only after the ordinary support route has been tried and has failed, and document what happened as you go — a broken report button is much harder to evidence afterwards.",
+        "One caution: raising a chargeback with your bank while Vinted is still handling a case has led to account bans, as we cover separately. Understand that trade before you make it."
+      ]
+    },
+    {
+      "heading": "If you are the seller and cannot dispute a buyer's claim",
+      "paragraphs": [
+        "The same broken flow hits sellers from the other direction. A buyer reports an issue, the order goes to Suspended with your money held, and when you try to respond or submit your side of the dispute the form fails with the same errors. Your money stays held while the window to respond burns down.",
+        "The workarounds are identical — browser first, then clean session, then support form with screenshots — but the urgency is different. In a seller-side dispute, evidence is what decides the case, and evidence you cannot submit is worthless. While you are blocked, collect it independently: listing photos as they appeared, your own pre-packing photos, the carrier tracking page with the delivery or collection scan, the packaging as sent, and a screenshot of the failed submission with a timestamp.",
+        "If the deadline passes and the claim goes against you, the appeal route sits in the moderation message or email rather than in the order. Vinted's dispute-resolution page confirms appeals must be made within 6 months and can only be made once."
+      ]
+    },
+    {
+      "heading": "How to avoid being caught by it again",
+      "paragraphs": [
+        "Open parcels the day they land rather than letting them stack up. The 2-day window starts from Vinted's notification that the order should have been delivered, not from the day you finally open the box.",
+        "And when a report does submit, screenshot the confirmation — the \"sent to seller\" screen, or the order showing as suspended. If a report silently failed, that screenshot is the difference between support being able to help you and a flat refusal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does \"each complaint order item must have item id present\" mean on Vinted?",
+      "answer": "It is an internal Vinted error code, not a message aimed at you. It means the app built your report without the identifier of the order item it refers to, so the server rejected it. It does not mean your account is blocked or your order is ineligible for a refund. The same report usually submits normally when filed from a browser instead of the app."
+    },
+    {
+      "question": "Can I report an issue on Vinted from a laptop if the app won't let me?",
+      "answer": "Yes, and it is the recommended first fix. Log in to vinted.co.uk in a desktop browser, open the order conversation and press \"I have an issue\" there. The website assembles the report differently from the mobile app, so an order that fails repeatedly on the phone often submits on the first attempt in a browser."
+    },
+    {
+      "question": "Have I lost my refund because the app wouldn't let me report in time?",
+      "answer": "Vinted's refund policy gives you 2 calendar days from the notification that the order should have been delivered to report an issue. If that window closes, the order completes automatically and the payment goes to the seller. The standard refund route is then gone, but you can still ask the seller directly, raise it with support quoting your screenshots of the failed attempts, and escalate to Vinted's legal contact or CEDR if support cannot resolve it."
+    },
+    {
+      "question": "Why do I get a different error after trying to report several times?",
+      "answer": "Repeated identical requests in a short space of time trigger rate limiting, which shows up as a message that you have exceeded the number of allowed requests. It is a temporary block on your device or connection, not an account penalty. Stop retrying, wait a few hours, and file the report from a browser on a different device."
+    },
+    {
+      "question": "Can Vinted support file the report for me if the button is broken?",
+      "answer": "You can ask, and you should. Open the Help Centre, pick a closely related article, and use the \"Contact us\" option at the bottom of it — that route does not require starting from an order. Include the exact error text, a screenshot showing the error alongside the order, the date and time of your attempts, and a clear statement of what you are trying to report. Support is slow, so file it the same day you hit the bug."
+    },
+    {
+      "question": "Does the same error affect sellers disputing a claim?",
+      "answer": "Yes. Sellers trying to respond to a buyer's claim can hit the same submission failures while the order sits Suspended and their balance is held. Use the same workarounds — browser first, then a clean app session — and gather your evidence independently in the meantime, including a timestamped screenshot of the failed submission, because that record is what you will need if the case goes against you and you appeal."
+    }
+  ]
+}
