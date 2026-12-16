@@ -1,0 +1,90 @@
+{
+  "title": "InPost Locker Full or Out of Order? What Happens to Your Vinted Parcel",
+  "intro": "If your InPost locker is full or temporarily out of order, your parcel is not lost — yet. InPost's redirection policy says that when a chosen locker is full or unavailable it may send the parcel to a nearby InPost Locker or Shop (it states never more than 750 metres away) and will notify you of the new location. If it still cannot be delivered, the parcel goes back to the seller and Vinted refunds the buyer. If the parcel is already inside a locker whose screen has died, the InPost app's Remote Opening feature can open the compartment without scanning anything — Vinted's help page directs anyone with a malfunctioning locker to the carrier, not to Vinted.",
+  "meta_description": "InPost locker full or out of order on a Vinted order? What happens to your parcel, the 72-hour collection window, how to open a dead locker, and what Vinted does if it goes back to the seller.",
+  "date_published": "2026-12-16",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What \"locker full\" or \"out of order\" actually means for your parcel",
+      "paragraphs": [
+        "They are two different problems. A full locker means the courier arrived with your parcel and had no compartment free — the parcel stays with the courier or at the depot and delivery is attempted again. An out-of-order locker means the machine itself is not working, most often because the screen is damaged or the software is down.",
+        "InPost's parcel redirection page sets out what it can do. For locker deliveries, if the chosen locker is full or temporarily unavailable, InPost may redirect the parcel to a nearby InPost Locker or Shop, never more than 750 metres from the chosen pick-up point, and says it will tell you the new location by email, push notification or text. You get 72 hours to collect once a parcel lands in a locker, with a reminder at 24 hours left, and uncollected parcels go back to the seller.",
+        "InPost's help centre adds that an out-of-order locker is usually back up in a day or two, though sometimes longer, and that every locker gets a daily courier visit to empty and refill it — usually early morning, with busier ones getting several trips a day."
+      ]
+    },
+    {
+      "heading": "If you are the buyer: what to do when the locker will not let you in",
+      "paragraphs": [
+        "Start with the InPost app, not the Vinted order screen. It shows the parcel's current location and whether the destination is the locker you picked or a redirected one. For collection you must go to the specific locker or shop listed in your confirmation email or in the app.",
+        "If the screen is dead or the code will not scan, InPost says the easiest option is Remote Opening in the InPost app, which opens your compartment without scanning anything. Users in the threads confirm this has worked when a screen was broken. If it fails, call 0330 335 0950 (Mon–Fri 7am–10pm, Sat–Sun 8am–8pm). Vinted's \"Collecting your order\" page says the same: if a compartment is broken or will not open or close, contact the carrier's customer support directly.",
+        "One quirk users report repeatedly: tracking can still say the locker is full after the parcel has actually been placed and a collection code issued by email. In a recent thread the poster collected using the code from their email while the app still showed the locker as full. Check your email and order page for a code before assuming the worst.",
+        "If the parcel never goes in, you are waiting on a redelivery or a return. Watch Vinted's clock: when Vinted notifies you that a parcel should have been delivered — or that the order seems lost — you have 2 days to press \"I have an issue\" and submit a claim, otherwise the order completes and the seller is paid. Vinted's \"Parcel wasn't delivered\" page lists what to include."
+      ]
+    },
+    {
+      "heading": "The parcel went to a different locker, nowhere near you",
+      "paragraphs": [
+        "This is the most common complaint after a full locker, and the hardest to undo. InPost's policy caps redirection at 750 metres from your chosen point, but users report being redirected much further away — one buyer was sent to a locker they could not reasonably reach without a car, another had their parcel delivered to a locker an hour away and missed the collection window.",
+        "There is no Vinted button to move a parcel to a different locker. Vinted's \"Collecting your order\" page addresses this exact case: if the parcel arrived at a pick-up point you did not choose and you cannot collect it, wait until the pick-up period ends, the courier returns the parcel, and Vinted cancels the order and refunds you.",
+        "InPost's app can redirect parcels, but its help page describes that as a home-delivery feature: you get a notification that a parcel is eligible, then open the app, tap \"Manage my parcel\" and choose \"Deliver to Locker\". It is not presented as a way to move a parcel already assigned to a locker. Users report InPost support saying the delivery address cannot be changed and telling them to contact the seller, who also has no control over it."
+      ]
+    },
+    {
+      "heading": "If you are the seller: dropped off, then the locker went out of order",
+      "paragraphs": [
+        "Sellers describe dropping parcels into a locker that then goes offline, with tracking still showing the items sitting inside it and buyers asking what is going on. Contact InPost directly first, because Vinted routes malfunctioning lockers to the carrier. Give InPost the tracking numbers and the drop-off locker, and note the date and time you called.",
+        "Keep your proof of shipping — drop-off receipt or email confirmation, the label and a photo of the packed parcel. Vinted's InPost help page says it compensates sellers for lost or damaged parcels provided they were packed properly, and that proof of shipping should be kept until the order completes. If Vinted's tracking does not update after drop-off, press \"I confirm that I've sent this order\" in the order conversation: Vinted lists failing to press it as a reason an order can be cancelled automatically.",
+        "If the parcel is returned to you, Vinted's \"A parcel is returning to me\" page says the return should reach you within 25 business days, tracked in the conversation with the buyer. When it arrives, press \"Mark as received\": Vinted cancels the order, refunds the buyer, and you can relist the item for them to buy again. If it arrives damaged, that page points to the compensation request process.",
+        "If it never comes back, treat it as lost rather than cancelled. Once InPost confirms in writing that the parcel is lost in transit, contact Vinted and open the lost-parcel claim; Vinted's \"Parcel wasn't delivered\" page lists the details needed, including tracking number and expected delivery date."
+      ]
+    },
+    {
+      "heading": "Why it keeps saying \"we'll be back\" and nothing moves",
+      "paragraphs": [
+        "The recurring pattern is a status reading some version of \"locker full — we'll be back\" with no redelivery after it. Long-running cases share the same shape: a local locker stays full or out of order for days or weeks, the parcel bounces between depot and locker, and support gives different answers each time.",
+        "Nobody official publishes the number of attempts before a parcel is returned, so do not rely on a figure from a comment. Users report being told different things by InPost: some that it reattempts daily and returns after four attempts, some around five days, others three attempts. What is consistent is that parcels do eventually go back, and that repeated calls to InPost with dates and screenshots are what people credit when a stuck parcel finally moves.",
+        "InPost's app availability is not always accurate either. In the recent \"Inpost full locker\" thread the poster's app showed only the large size full while parcels to that locker had been stuck for days. Treat the app as a guide, not gospel.",
+        "If Vinted's tracking has not moved for a long stretch, Vinted's \"A parcel is returning to me\" page says to contact Vinted once more than 25 business days have passed since shipping without the return arriving. Before that, both the buyer's refund and the seller's compensation depend on the carrier's own records — which is why the InPost reference number and your call notes matter."
+      ]
+    },
+    {
+      "heading": "How to avoid the full-locker lottery next time",
+      "paragraphs": [
+        "Buyers: check compartment availability before you choose a locker. InPost says the \"Find a locker\" screen in its app shows how much space is available and which sizes are free, and the map suggests alternatives if the nearest is full. If your usual locker has been repeatedly full, pick a different InPost point or an InPost shop.",
+        "Sellers: if a particular locker keeps letting you down, you can turn InPost off. Vinted's InPost help page says InPost is on for buyers by default and can be managed or disabled under Profile, Settings, Postage. Changes apply to future orders only — a sold item's shipping option cannot be switched.",
+        "One buyer tip from the threads: if your parcel is in a locker and you cannot get there within the 72-hour window, InPost says collection details can be shared with a friend or family member to collect it for you. That beats letting it expire and going through the return-and-refund process."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "My InPost locker says out of order — is my parcel still inside?",
+      "answer": "Possibly. If tracking says the parcel was placed in the locker, it is likely still there and the machine has failed around it. Try Remote Opening in the InPost app, which opens the compartment without using the screen, then call InPost on 0330 335 0950 if that does not work. Vinted's help page says to contact the carrier directly when a locker is malfunctioning. If tracking never showed the parcel as placed, it is more likely still with InPost awaiting another attempt."
+    },
+    {
+      "question": "What does \"locker full — we'll be back\" mean on InPost tracking?",
+      "answer": "The courier attempted delivery and found no free compartment. InPost says lockers are emptied and refilled at least once a day, usually in the morning, and busy ones get several visits. If the chosen locker stays full or unavailable, InPost's redirection policy says it may move the parcel to a nearby InPost Locker or Shop within 750 metres and notify you of the new location."
+    },
+    {
+      "question": "Will InPost send my Vinted parcel back to the seller if the locker stays full?",
+      "answer": "It can. InPost says lockers hold parcels for 72 hours after arrival, with a reminder at 24 hours left, and uncollected parcels go back to the seller. For parcels that never get into the locker, users report repeated failed attempts followed by a return. Once the parcel is on its way back, Vinted cancels the order and refunds the buyer."
+    },
+    {
+      "question": "My parcel was redirected to a locker I can't get to. Can I get it moved back?",
+      "answer": "There is no Vinted button for this, and InPost's app redirection is described for home-delivery parcels, not parcels already assigned to a locker. Vinted's \"Collecting your order\" page says that if a parcel arrives at a pick-up point you did not choose and you cannot collect it, wait for the pick-up period to end — the courier returns it, the order is cancelled and you are refunded. Users report InPost support refusing to change the delivery point."
+    },
+    {
+      "question": "How long does it take for a returned parcel to get back to the seller?",
+      "answer": "Vinted's help page says the package should return within 25 business days, excluding weekends and public holidays, and the return can be tracked in the conversation screen. If it has not arrived after 25 business days from shipping, Vinted says to contact them. When the seller receives it, they press \"Mark as received\", the order is cancelled and the buyer is refunded."
+    },
+    {
+      "question": "Can I stop buyers choosing InPost on my listings?",
+      "answer": "Yes. Vinted's InPost shipping page says InPost is available to buyers automatically and can be managed or disabled under Profile, Settings, Postage. Changes apply only to future orders, and a buyer may still pick an InPost option if it is the only one available to them."
+    }
+  ]
+}
