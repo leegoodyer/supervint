@@ -1,0 +1,89 @@
+{
+  "title": "Vinted Pro Verification Keeps Failing? Why Your Balance Is Blocked and How to Get Verified",
+  "intro": "If your Vinted Pro verification keeps failing, you are not banned and the money has not gone — but the check is not run by Vinted. It is a Know Your Business (KYB) check carried out by the payment provider behind your Vinted Balance (Vinted Pay in the UK, or Mangopay), and the wallet stays suspended until it passes. Three causes dominate seller threads: the registered business name on your Pro profile not matching your legal name, the wrong business type selected (sole trader when you are a limited company, or the reverse), and documents that do not show the legal representative's name and a visible date. Fix those, then escalate in writing — the provider's complaints process explicitly covers KYC problems.",
+  "meta_description": "Vinted Pro verification rejected again and your balance is stuck? The documents the payment provider compares, why the name mismatch happens, and the complaints route that reaches a human.",
+  "date_published": "2026-12-18",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What the \"verification rejected\" message actually is",
+      "paragraphs": [
+        "The message says your documents were rejected and asks you to upload again, without naming the detail that failed. The decision is made by the payment provider's verification team, not Vinted support. Vinted's help page on ID checks says its providers — VintedPay or Mangopay — collect data for a Know Your Customer (KYC) and Know Your Business (KYB) check, that this is a legal requirement, and that Vinted does not store the documents: they go straight to the provider.",
+        "It is a wallet check, not a moderation decision. Your Pro badge and listings can stay live while the balance is suspended. The same help page says the provider can suspend access to your Vinted Balance, so it cannot be used to pay and withdrawals are prevented; the Pro Terms say that if you fail a KYC check, your Vinted Wallet will be suspended and you may not be able to make purchases with its funds or make a payout.",
+        "It also arrives long after the wallet opened. Vinted's help page lists reaching the withdrawal limits as a reason Mangopay may request documents, and says providers can ask again periodically or when a document is expiring. That matches the threads: sellers withdrawing without issue for months found the next withdrawal paused with nothing changed on their side."
+      ]
+    },
+    {
+      "heading": "Why it keeps failing: the five reasons in the threads",
+      "paragraphs": [
+        "Name mismatch. The most common cause. The registered business name on your Pro profile must be the legal representative's name — for a sole trader, your own legal name as printed on your ID and HMRC paperwork. Sellers report being told to change it to match when they thought it already did; usually it is a shop or trading name in the business-name field, a missing middle name, or an initial replacing the first name on the tax document. The field sits at the bottom of profile settings and is greyed out — support has to change it.",
+        "Wrong business type. Sellers who opened Pro as a sole trader but operate as a limited company (or the reverse) can never pass: the entity on the account has to match the documents. One seller with around £1,000 blocked sent a Certificate of Incorporation and a Companies House snapshot and was rejected because the account was registered as a sole trader.",
+        "No name and date on the document. Vinted's KYB page says proof of registration must show the legal representative's name and a visible date. P60s, UTR letters and tax returns are all reported as rejected where the name is shortened or the date is absent.",
+        "Upload quality. Vinted's verification help page says screenshots, edited or cropped images, glare, blur and missing corners are grounds for rejection, and that both sides of an in-date ID must be uploaded.",
+        "Form details that disagree. One seller was rejected for putting their business address where the form asked for their personal one; another could not load the upload form on a phone and had to use a desktop."
+      ]
+    },
+    {
+      "heading": "What the check is comparing — and what sole traders got through",
+      "paragraphs": [
+        "Vinted's KYB help page reads like a checklist. Representative: full name, nationality, date of birth, email, country of residence and an ID document. Business: registered legal name, business email and registered legal address, plus proof of registration showing the legal representative's name and a visible date.",
+        "The accepted proof depends on entity type — sole trader, non-profit or company. For a company the page asks for proof of registration from Companies House, articles of association, the business registration number and an Ultimate Beneficial Owner declaration (someone owning more than 25% of shares or voting rights, or a statutory director). For sole traders it requires name and date but names no single UK document, which is why support replies in the threads keep changing.",
+        "What worked, per the threads: the HMRC tax year overview for the most recent year saved as a PDF. Sign in with Government Gateway, open Self Assessment, choose \"view your tax year overview\", pick the latest tax year and print to PDF — it shows full name, UTR and date, and a zero figure is acceptable if you have not filed. Others combined that in one PDF with app screens showing full legal name, UTR and National Insurance number, and only got through once the profile name matched the documents in full, middle names included. Several were rejected more than ten times before approval."
+      ]
+    },
+    {
+      "heading": "Five minutes of checks before you submit again",
+      "paragraphs": [
+        "Open your profile in a desktop browser, not the app — sellers report the form crashes or will not load on mobile. Find the registered business name at the bottom of your settings; it must be your legal name, not a trading name, matching your ID and tax documents character for character. Confirm the business type is right before uploading anything.",
+        "Then send one PDF containing proof of registration with a visible date, something showing your full name and UTR, and both sides of an unexpired ID. Check the address fields: the business address and the representative's own address are different. Keep every file and note the date of each submission — sellers who got verified could show exactly what had already been rejected."
+      ]
+    },
+    {
+      "heading": "Breaking the loop: the complaint that reaches a person",
+      "paragraphs": [
+        "Support replies in the threads follow a script: wait 48 hours, escalated to the relevant team, upload the documents again. Sellers describe weeks or months of it — one rejected more than ten times, another approved \"out of nowhere\" after re-sending the same files. A formal complaint reaches a different queue.",
+        "If your provider is Vinted Pay, its complaint rules explicitly list \"you are having trouble completing the Know your Customer (KYC) identity check\" as a valid reason to complain. Use the form at vintedpay.com/uk/complaints-rules, email legal@vintedpay.co.uk, or write to the Complaints Officer, 25 Worship Street, London EC2A 2DX. It aims to acknowledge within 5 business days and send a final response within 15 business days, or 35 in exceptional cases. If that does not resolve it, or no response arrives, the Financial Ombudsman Service takes complaints within 6 months. Vinted Pay handles complaints about money and identity checks only — not labels, item disputes or rule bans.",
+        "For Mangopay accounts the equivalent is uk-complaint@mangopay.com (Mangopay UK Limited): acknowledged within 2 business days, answered within 15 business days or 35 calendar days if extended, then the Financial Ombudsman Service. For legal or regulatory issues the standard route cannot handle, Vinted's dispute-resolution page lists legal@vinted.com — some threads still give legal@vinted.co.uk, but the live help page is the one to trust.",
+        "Sellers report that a written complaint around a rejection coincided with approval — a report, not a promise. Never edit or fabricate a document: Vinted's help page warns that suspicious or fake documents can mean withdrawals blocked permanently or the account banned."
+      ]
+    },
+    {
+      "heading": "While the balance is blocked",
+      "paragraphs": [
+        "The money sits with the payment provider, a regulated e-money institution, not with Vinted, so it is frozen rather than lost. Keep shipping live orders; sellers who cancelled orders to tidy up collected cancellations and still had no verification.",
+        "The check can affect more than payouts. The Pro Terms warn that a provider change you do not complete can hit payouts, generating and downloading shipping labels, and uploading new items. One new Pro seller reported being unable to generate labels or add bank details, was told to wait, and cancelled the orders. If labels fail at the same time, get the written complaint in early.",
+        "If a final response leaves your own money inaccessible, the next step is the Financial Ombudsman Service. Beyond that, the threads that recovered funds discuss a letter before action and small claims. Keep the documents, submission dates and complaint reference."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long does Vinted Pro verification take?",
+      "answer": "The app tells sellers it will take a few minutes, and some are approved quickly, but the threads describe days, weeks and sometimes months of rejections. If you complain to Vinted Pay in writing, its rules say it aims to acknowledge within 5 business days and give a final response within 15 business days, or 35 in exceptional cases. Mangopay UK acknowledges within 2 business days and replies within 15 business days."
+    },
+    {
+      "question": "Why does Vinted say my registration document does not match the registered legal representative?",
+      "answer": "Usually because the registered business name on your Pro profile is not your own legal name exactly as it appears on the document. That name is at the bottom of your profile settings and largely greyed out, so support has to change it. Check for a trading or shop name in that field, a missing middle name, or an initial instead of your full first name — then resubmit the same document."
+    },
+    {
+      "question": "Vinted Pro verification rejected as a sole trader — what document do they want?",
+      "answer": "Vinted's KYB page says proof of registration showing the legal representative's name and a visible date. In the threads the document that most often worked was the HMRC tax year overview for the most recent year saved as a PDF, sometimes combined with HMRC app screens showing full legal name, UTR and National Insurance number. P60s and letters without a full name and a date are repeatedly reported as rejected."
+    },
+    {
+      "question": "I chose sole trader but my business is a limited company — how do I fix it?",
+      "answer": "The entity type has to be corrected before any document can match, so ask support to change it and expect to supply company documents: proof of registration from Companies House, articles of association, the business registration number and an Ultimate Beneficial Owner declaration. One seller who sent a Certificate of Incorporation and a Companies House snapshot was still rejected because the account was registered as a sole trader. Do not register a company purely to satisfy the check without advice — it brings filing and tax obligations."
+    },
+    {
+      "question": "Can I still sell and withdraw while Pro verification is pending?",
+      "answer": "Vinted's help page says the payment provider can suspend access to your Vinted Balance, preventing withdrawals, and the Pro Terms say the wallet can be suspended if a KYC check is failed. Sellers report the Pro badge and listing access stay while payouts stop, and one new Pro seller reported shipping labels and bank details also being blocked. Assume money in the wallet is inaccessible until the check passes."
+    },
+    {
+      "question": "Who can I complain to about a stuck Vinted Pay identity check?",
+      "answer": "Vinted Pay's complaints process covers trouble completing the KYC identity check. Use the form at vintedpay.com/uk/complaints-rules, email legal@vintedpay.co.uk or write to the Complaints Officer, 25 Worship Street, London EC2A 2DX. It aims to respond within 15 business days (35 in exceptional cases), after which you can go to the Financial Ombudsman Service within 6 months. For Mangopay UK the address is uk-complaint@mangopay.com; for legal issues Vinted lists legal@vinted.com."
+    }
+  ]
+}
