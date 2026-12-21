@@ -1,0 +1,96 @@
+{
+ "title": "Vinted Says \"Member Blocked\" After You Bought or Sold Something — What It Means",
+ "intro": "\"Member blocked\" in red on a Vinted profile means Vinted has blocked that account — it does not mean the person blocked you. If you are the buyer, Vinted's own help page says a seller whose account was blocked shortly after your order can still send the item, and that otherwise you wait: the order cancels after the shipping deadline and you get your money back. If you are the seller and the buyer was blocked, the sale is not cancelled — post with the label Vinted gave you and the order completes on the normal delivery timer. Here is what each side sees, what the deadlines are, and what to do if the parcel turns up anyway.",
+ "meta_description": "Vinted says \"Member blocked\" on the seller or buyer in your order? It means Vinted has blocked their account, not that they blocked you. What happens to your parcel, your refund and your money — and what to do next.",
+ "date_published": "2026-12-21",
+ "author": "Supervint Team",
+ "pillar_page": "/help",
+ "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+ "cta_text": "Get alerted the moment genuine items are listed",
+ "cta_href": "/#pricing",
+ "body": [
+  {
+   "heading": "What \"Member blocked\" actually means",
+   "paragraphs": [
+    "When you open the other person's profile and see \"Member blocked\" — often in red — that is Vinted's label for an account Vinted itself has blocked. Their wardrobe, reviews and photo are gone. Vinted's help page on account blocks explains a block is a moderation decision: temporary (restored automatically after 7–30 days, Vinted says, with the end date shown when you log in) or permanent, for reasons from counterfeit items and prohibited listings to commercial selling without a Pro account.",
+    "It is not the same as the member blocking you. Under Vinted's help page on blocking another member, when a user blocks you they simply can no longer message you or buy your items, and you lose sight of their listings. \"Member blocked\" is what Vinted's own block looks like on a profile.",
+    "Users also report Vinted does not let either side block the other while an order is active. So if the order is still live and the profile says \"Member blocked\", the block came from Vinted. The exception is an order cancelled first: then it could be a personal block."
+   ]
+  },
+  {
+   "heading": "You're the buyer: what happens to your order and your money",
+   "paragraphs": [
+    "This is the case Vinted documents. On its \"Blocking another member\" help page, under Good to know, Vinted states: \"As a buyer, if you've placed an order and shortly after that the seller's account was blocked by our team, they'll still be able to send you the item. Otherwise, simply wait for the order to cancel on its own — you will get your money back safely.\"",
+    "The clock behind that automatic cancellation is the ordinary shipping deadline. Vinted's \"How shipping works\" page gives the seller 5 business days to send the item (sellers can request a 3- or 5-day extension, which needs the buyer to accept). Its \"Order was cancelled. What happened?\" page lists the triggers, including the seller failing to download the label or send within 5 business days, or sending with a different shipping method from the one you chose.",
+    "Two pieces of fine print. Vinted warns the automatic cancellation may not fire the instant the deadline passes. And if the seller posts the parcel after the deadline but before the cancellation goes through, Vinted says it will ask the buyer to refuse the parcel so it travels back to the seller."
+   ]
+  },
+  {
+   "heading": "Should you cancel the order yourself?",
+   "paragraphs": [
+    "Vinted lets both buyer and seller cancel before the item is shipped, and its help page adds one line: inform the other member first to avoid automatic negative feedback. You cannot inform someone whose account is blocked. Users who cancelled in this position report being hit with an automatic one-star review, while those who waited out the shipping deadline reported a refund with no feedback attached.",
+    "So the lower-risk path, straight from Vinted's own guidance, is to leave the order alone and let the shipping deadline cancel it.",
+    "Once an order cancels, Vinted's cancellation page says the refund takes from a few hours to 5 business days depending on how you paid. If that has passed, contact Vinted through the Help Centre with the order selected rather than opening a dispute with your bank."
+   ]
+  },
+  {
+   "heading": "If the parcel turns up anyway (or turns up after your refund)",
+   "paragraphs": [
+    "Blocked accounts sometimes still post. Vinted's help page says the seller can still send the item, and users in several threads report receiving parcels from sellers blocked before or shortly after despatch. Photograph any parcel like this before opening it and film the opening.",
+    "Your formal window as a buyer is short. Vinted's \"Returning an item\" page says to press \"I have an issue\" within 2 days from being notified by Vinted that the item should have been delivered. If you do not report an issue in that time, or you press \"Everything is OK\", the order completes automatically and your payment is sent to the seller. If you report it, the seller can offer a partial refund, a full refund, or ask for the item back — and if they do not respond, Vinted tells you to contact them via the button on the page.",
+    "Where the seller is the blocked party, users report Vinted usually refunds without requiring a return, because the blocked account cannot action one. That is a pattern in the threads, not a published rule.",
+    "If the parcel arrives after the order was cancelled and you were refunded, you cannot message the seller or open a return on a cancelled order. Contact Vinted through the Help Centre and tell them an item from a cancelled order has arrived. Do not send money to anyone off the platform."
+   ]
+  },
+  {
+   "heading": "You're the seller: the buyer's account has been blocked",
+   "paragraphs": [
+    "The sale itself is not cancelled by the buyer's block. You will usually still have the label Vinted issued at checkout, and you should post using that exact shipping method — Vinted's shipping page warns that a different provider means tracking will not update and the order will be cancelled and the buyer refunded. Keep your proof of postage.",
+    "You will not get replies. Users who have been blocked report they can still open messages and see them, but cannot write back — which is why some sellers describe being left on \"seen\". Expect silence rather than refusal.",
+    "Payment runs on the ordinary timer. Vinted's \"Getting paid for a completed sale\" page says an order is completed when the buyer presses \"Everything is OK\", or 2 days after the buyer gets the order without confirming or reporting an issue; the payment then moves from pending to available within 2 days, Monday to Friday. A blocked buyer cannot press anything, so the automatic 2-day completion is what you rely on. Users report the same: if the blocked buyer collects the parcel, the sale completes on the timer; if they never collect, it goes back to you.",
+    "If the label will not generate because of the account state, the order cancels itself after the 5-business-day deadline — Vinted's cancelled-orders page lists failure to download the label or send on time as automatic cancellation triggers. Do not post with your own label or an off-system courier to beat it; that removes your protection."
+   ]
+  },
+  {
+   "heading": "If it's your own account showing \"Member blocked\"",
+   "paragraphs": [
+    "Then the block is on you, and the route is an appeal. Vinted's help page on blocked accounts says the appeal link is in the inbox message or email carrying the official moderation decision, that you can appeal once and within 6 months, and that you should explain why the decision was wrong. If you have only had a \"your account is under review\" message, wait for the final decision before appealing.",
+    "A permanently banned account can still log in to contact support about unbanning and to withdraw earnings from the Vinted Balance, Vinted says — though withdrawals may not be possible where the ban relates to fraud risk or a compromised account. Mind the timing trap users describe: orders already placed keep counting down their deadlines while you cannot get into the account."
+   ]
+  },
+  {
+   "heading": "When to contact Vinted, and how",
+   "paragraphs": [
+    "For anything tied to an order — a parcel that never moved, a refund that has not arrived, a blocked seller — Vinted's dispute-resolution page directs you to the Help Centre and to select the order you need help with; the contact option sits at the bottom of the relevant help article. Appeals are only for the blocked member's own account, so there is nothing for you to appeal on someone else's behalf.",
+    "For specific legal or regulatory issues, that page lists a legal team contact address, and for unresolved disputes it points to external channels including the Centre for Effective Dispute Resolution. Use those only after the in-app route has stalled.",
+    "One practical tip from the threads: screenshot the listing and its photos as soon as you buy. Once a seller is blocked the listing disappears from your order view, and buyers who needed to prove what was advertised no longer had it."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "question": "Does \"Member blocked\" on Vinted mean they blocked me?",
+   "answer": "No. \"Member blocked\" is Vinted's label for an account Vinted has blocked after a moderation decision. When another member blocks you, Vinted's help page says they simply cannot message you or buy your items — it does not put that label on their profile. Several users also report that Vinted does not allow blocking while an order is active, so on a live order the block almost always came from Vinted."
+  },
+  {
+   "question": "Will I get my money back if the seller is blocked on Vinted?",
+   "answer": "Yes. Vinted's help page states that if the seller's account was blocked shortly after your order, the seller may still send the item, and otherwise you should wait for the order to cancel on its own — you will get your money back safely. Cancellation happens after the 5-business-day shipping deadline, and refunds take from a few hours to 5 business days depending on your payment method."
+  },
+  {
+   "question": "Can a blocked Vinted seller still send my item?",
+   "answer": "Yes. Vinted's \"Blocking another member\" help page says explicitly that a seller whose account was blocked shortly after the order can still send the item. Users report it happening, sometimes days after the block. If it arrives, check it thoroughly and report any problem within the 2-day window."
+  },
+  {
+   "question": "How long does it take for the order to cancel on its own?",
+   "answer": "Vinted gives the seller 5 business days to download the label and send the item, and says the order cancels automatically if they fail to do either. Vinted also warns that the automatic cancellation may not happen immediately after the deadline passes."
+  },
+  {
+   "question": "The buyer's account was blocked after I sold something — do I still get paid?",
+   "answer": "The order is not cancelled by the buyer's block. Post with the label Vinted gave you and keep proof of postage. Vinted completes an order 2 days after the buyer receives it if they do not confirm or report an issue, and pays out within 2 days after that. If the buyer never collects the parcel, users report it is returned to the seller."
+  },
+  {
+   "question": "The item arrived after I was already refunded — what should I do?",
+   "answer": "You cannot message a blocked seller or open a return on a cancelled order. Contact Vinted through the Help Centre and tell them an item from a cancelled order has arrived. Do not send money to the seller outside Vinted."
+  }
+ ]
+}
