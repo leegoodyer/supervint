@@ -1,0 +1,98 @@
+{
+ "title": "Vinted Relay Mixed Up Your Parcels? Buyer Got the Wrong Item — What to Do",
+ "intro": "If a buyer says they received the wrong item and the order went by Relay, the most likely cause is a label mix-up at the drop-off shop or inside Relay's network — not you sending the wrong thing, and not a scam. Don't cancel the order and accept the loss. Ask the buyer to press \"I have an issue\" in the order conversation, which suspends it, then contact Vinted yourself with your proof of postage: the item was never yours, and the parcel carried your tracking number. Vinted's published compensation covers parcels the carrier confirms are lost or damaged — Relay is a listed carrier — so a mix-up belongs in a carrier investigation, not in your pocket.",
+ "meta_description": "Buyer received someone else's parcel via Vinted Relay? It's usually a label mix-up at the drop-off shop, not a scam. What sellers and buyers should do, how to report it to Vinted, and whether you can turn Relay off.",
+ "date_published": "2026-12-23",
+ "author": "Supervint Team",
+ "pillar_page": "/help",
+ "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+ "cta_text": "Get alerted the moment genuine items are listed",
+ "cta_href": "/#pricing",
+ "body": [
+  {
+   "heading": "How a Relay parcel ends up with the wrong label",
+   "paragraphs": [
+    "Relay is a drop-off service: Vinted gives the seller a QR code or digital label, and the shop scans it, prints the carrier label and attaches it at the till. Either labels are swapped at the counter while parcels are bagged, or they are mixed further along in Relay's network — either way, a parcel arrives with your tracking number on it and it isn't yours.",
+    "The pattern recurs across r/vinted, r/vintedUK and the UK Facebook Vinted groups: one seller had several suspended transactions in a fortnight, another says three of five parcels posted the same day reached buyers with items she had never listed.",
+    "That is the signature of a mix-up rather than a scam: the buyer's photos show your tracking number on the label, but the item and packaging are things you have never owned. The label was right; the parcel underneath it was wrong. Sellers report Relay support telling them the seller had dispatched the wrong item — which is what the tracking record shows, even when it isn't what happened."
+   ]
+  },
+  {
+   "heading": "If you are the seller: what to do in the first 24 hours",
+   "paragraphs": [
+    "Don't cancel the order. Cancelling refunds the buyer immediately and leaves you holding the loss. Vinted's \"I've sent the wrong item\" page assumes you packed the wrong thing — buyer returns it, you cancel. That is the wrong route here, because you never had the item the buyer received.",
+    "Ask the buyer to open the issue. Vinted's shipping help page says a buyer who has received the wrong order should open the order conversation, press the information icon in the top right, select \"Help\" and choose the relevant problem. A buyer pressing \"I have an issue\" within 2 days of the delivery notification is what suspends the order and stops payment completing.",
+    "Then contact Vinted yourself through the same order — Vinted's page says to do this if the buyer isn't responsive, attaching proof of shipping. Put the key sentence in writing: the buyer received an item that was never in your possession, and the parcel delivered carried your tracking number, so the labels were mixed up in Relay's network. Ask Vinted to raise it with Relay as a carrier investigation.",
+    "Build the evidence pack first: the drop-off receipt or QR confirmation; the tracking number and its history; photos of the item packed and sealed before posting; the listing photos; the shop name and time of drop-off; and the buyer's photos of the foreign parcel and its label. Their photo of your tracking number on packaging you have never used is usually the most useful image, because it shows both halves of the mix-up.",
+    "Don't refund the buyer directly or agree to have the wrong parcel sent to your home outside Vinted's process — neither is protected. Vinted says it replies within 48 hours once an issue is escalated."
+   ]
+  },
+  {
+   "heading": "What Vinted will actually do with a mix-up claim",
+   "paragraphs": [
+    "The order stays suspended while the issue is open. Vinted's refund process gives the buyer 2 days from the \"should have been delivered\" notification to report a problem, and the seller 2 days to respond to a claim; if you don't respond, the order can be refunded to the buyer.",
+    "Vinted's published seller compensation is written for parcels the shipping provider confirms are lost or damaged: it requires the prepaid Vinted-generated label, caps at £500, and Relay appears in the carrier list on that page. There is no separate published paragraph for swapped labels, so treat the outcome as case by case. What sellers report is consistent: where the evidence plainly showed a carrier mix-up, Vinted refunded the buyer and compensated the seller; where the seller could show nothing beyond their word, the claim drifted towards the standard \"wrong item sent\" refund.",
+    "Expect it to be slow. Vinted says investigating lost or damaged parcels can take several weeks. If a compensation payout is made for a parcel treated as lost, Vinted's terms say ownership transfers to Vinted Go UAB — if the parcel surfaces later, it isn't yours to keep as well as the money.",
+    "If several of your orders went out together, each is a separate claim with its own evidence."
+   ]
+  },
+  {
+   "heading": "Can you turn Relay off? What the settings actually do",
+   "paragraphs": [
+    "Vinted's help page on managing shipping options says sellers choose which providers buyers see: Profile, Settings, Postage, then under \"Shipping as a seller\" pick \"From your address\" or \"From a drop-off point\" and use the toggles. Changes only apply to future orders.",
+    "It also admits the limits. Some options cannot be disabled and their toggles are greyed out. A disabled option may still appear at checkout if that is the buyer's only way to complete the purchase — and Vinted says you can then cancel the order without receiving negative feedback. That is the rule to rely on if a Relay order comes in and you can't reach a drop-off point.",
+    "Sellers report this getting harder. Relay has turned up switched on in postage settings without them enabling it. In the most recent wave of threads, Relay vanished from some sellers' options entirely so there was nothing to toggle off, while others said it was still visible on the website even though it had gone from the app.",
+    "Buyers have no equivalent setting: users report no way to block a carrier at checkout, only asking the seller to turn Relay off. And if you cancel a sale because the delivery method doesn't suit you, the listing goes with it — relisting starts the views and favourites again from zero."
+   ]
+  },
+  {
+   "heading": "If you are the buyer who received a stranger's parcel",
+   "paragraphs": [
+    "Keep the parcel — don't bin it, forward it or hand it to anyone who turns up asking. Photograph the outside, the label with its tracking number and the contents, then press \"I have an issue\" within 2 days of the delivery notification. Say the item and packaging are not what was listed, the label carries the seller's tracking number, and you believe the courier mixed up two parcels.",
+    "Vinted's standard wrong-item page tells buyers to return the item to the seller and be refunded when the seller cancels. In a mix-up that can mean posting a stranger's parcel to a seller who never owned it. Tell Vinted you will return it wherever they direct, and wait for their instruction.",
+    "If Relay contacts you, keep the correspondence — sellers describe it as slow to answer and contactable by email. Don't pay anyone to release a parcel."
+   ]
+  },
+  {
+   "heading": "How to tell a Relay mix-up from a scam claim",
+   "paragraphs": [
+    "With a genuine mix-up, the buyer's photos show a parcel carrying your tracking number, a label belonging to your order, and an item that has nothing to do with your listing. The buyer is usually as confused as you and happy to raise the issue in the app.",
+    "Red flags the other way: the buyer won't use \"I have an issue\" and pushes for a refund by bank transfer or PayPal; the packaging in their photos is nothing like what you posted and the label doesn't match your tracking; the photos look filtered or generated; or the story changes between messages. That is when to treat the claim as false rather than a courier error."
+   ]
+  },
+  {
+   "heading": "Reducing the risk on future Relay orders",
+   "paragraphs": [
+    "Photograph the sealed parcel with the label on before it leaves your hands and keep the receipt until the order completes. Where the shop prints the label, watch it being scanned and check the tracking number matches the order before you walk away.",
+    "Vinted gives sellers 5 business days to send, with a 3- or 5-day extension available on the conversation screen if the buyer accepts it — better than posting late or cancelling in a rush.",
+    "If Relay is still in your postage settings and you don't want it, switch it off, knowing a Relay order may still arrive if that was the buyer's only delivery choice. Cancel before posting rather than sending and hoping: a cancelled sale is recoverable, a lost parcel is weeks of emails."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "question": "The buyer says they got the wrong item via Relay but I sent the right one — what do I do?",
+   "answer": "Treat it as a label mix-up and don't cancel. Ask the buyer to press \"I have an issue\" in the order conversation within 2 days of the delivery notification, which suspends the order. Then contact Vinted yourself through the same order with your proof of shipping — Vinted's shipping help page says to do this if the buyer isn't responsive. Tell them the buyer received an item you have never owned and that the parcel carried your tracking number."
+  },
+  {
+   "question": "Should I contact Relay or Vinted about a mixed-up parcel?",
+   "answer": "Vinted first, because the label was bought through Vinted and the refund or compensation decision sits with them. Vinted can raise a carrier investigation with Relay. Separately, sellers report contacting Relay support themselves and being told the seller dispatched the wrong item, so keep those replies — they show what the carrier's record says — but don't rely on Relay to refund you."
+  },
+  {
+   "question": "Will I still get paid if the buyer received the wrong parcel?",
+   "answer": "The order is suspended until the claim is decided, so payment waits. Vinted's published seller compensation covers parcels confirmed lost or damaged by the carrier, up to £500, using the Vinted-generated label, and Relay is among the listed carriers. There is no separate published rule for swapped labels, so outcomes vary; sellers report Vinted refunding the buyer and compensating the seller where the evidence showed a courier mix-up."
+  },
+  {
+   "question": "Can I turn Relay off in my Vinted shipping options?",
+   "answer": "Go to Profile, Settings, Postage, then under \"Shipping as a seller\" choose your address or drop-off option and use the toggles. Vinted says some options cannot be disabled — those toggles are greyed out — and a disabled option can still be shown at checkout if it is the buyer's only way to complete the purchase. In that case Vinted says you may cancel the order without negative feedback. Sellers have reported Relay vanishing from those settings altogether, so check before each listing."
+  },
+  {
+   "question": "How long does a Vinted Relay mix-up investigation take?",
+   "answer": "Longer than a normal refund. Vinted says investigations into lost or damaged parcels can take several weeks, and it aims to reply within 48 hours once an issue is escalated to it. Sellers in the threads describe weeks of back-and-forth with both Vinted and Relay, with the order staying suspended in the meantime."
+  },
+  {
+   "question": "A stranger's Vinted parcel turned up at my address — what should I do with it?",
+   "answer": "Photograph the parcel, its label and the contents, then press \"I have an issue\" in your order within 2 days of the delivery notification and explain that the item and packaging are not what you ordered and that the label carries the seller's tracking number. Keep the parcel until Vinted tells you where to send it. Don't forward it yourself, don't hand it to someone who knocks, and don't pay anyone to release it."
+  }
+ ]
+}
