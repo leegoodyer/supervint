@@ -1,0 +1,97 @@
+{
+  "title": "Vinted Banned Me for \"Illicit Activity\" After I Reported a Scam — What It Means and How to Appeal",
+  "intro": "\"Illicit activity\" is the wording in Vinted's permanent-ban message, and it is the one members most often receive within hours or days of raising an issue — after an empty mailer, the wrong item, or a parcel that arrived damaged. It does not name the transaction. The same template covers scams, trademark and copyright reports, and multiple accounts, so the message never tells you which triggered it. What does work: use the single appeal link inside that message once, within six months, with a dated evidence pack. Do not open a new account, and do not go to your card provider first.",
+  "meta_description": "Vinted permanently banned your account for \"illicit activity\" right after you reported a scam? The message is a template, the appeal is one-shot, and the order you do things in matters.",
+  "date_published": "2026-12-28",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What the \"illicit activity\" message actually says",
+      "paragraphs": [
+        "The wording members paste into r/vinted and r/vintedUK reads like this: \"Due to illicit activity being identified on your Vinted account, which goes against our Terms and Conditions, we have no choice but to permanently ban your account from Vinted.\" It goes on to say that \"engaging in scams or illicit activity, misusing our platform, or selling items that infringe on trademarks, designs, copyrights, or other intellectual property rights are serious matters\", and ends by warning that \"creating multiple accounts goes against our Terms and Conditions, so any further accounts you create will be removed.\"",
+        "Read that again and notice what it does not say. It does not name an item, an order, a buyer, or a report. One template is doing the work for several unrelated ban categories at once, which is why a seller with a hundred clean transactions and a five-star average can receive exactly the same message as a genuine fraudster — and why asking support \"what did I do?\" tends to come back with the same text again.",
+        "That matters for how you read the timing. If the ban arrived the day after you opened an issue, the message itself will not confirm the link. You have to build the case from your own order history."
+      ]
+    },
+    {
+      "heading": "Why so many of these bans land right after you report a problem",
+      "paragraphs": [
+        "In thread after thread the sequence is the same: a buyer receives an empty bag or the wrong item, opens an issue, gets a refund — and then finds the account permanently blocked. Sellers report it too, after disputing a buyer's claim rather than accepting a full refund, and after filing an investigation dispute on a bundle where one piece arrived broken. Several say the ban landed before the other side had even received the parcel.",
+        "Vinted's own help page on blocked accounts lists the reasons a permanent ban can be applied, and one of them is \"committing fraud or scamming other members\". When you report a transaction, the account on the other end is also able to report yours, and a moderation system looking at a flagged account sees an accusation attached to it. Members describe support refusing to say which transaction or which report was involved, and replying that the decision is final.",
+        "Treat this as a pattern, not a proven cause. Vinted publishes no data on what triggers a specific ban, and people are banned for reasons with no dispute attached — counterfeit calls, prohibited items, commercial-selling flags, linked accounts. But the dispute-then-ban order appears often enough that it is the first thing to document."
+      ]
+    },
+    {
+      "heading": "What Vinted's own help page says about a permanent ban",
+      "paragraphs": [
+        "The help article \"My account was blocked (I want to appeal the decision)\" governs your next move. The appeal link sits in the Vinted inbox message or email containing the official moderation decision. You can appeal only once, within six months of that notice. If all you have is a message saying the account is under review, there is nothing to appeal yet — wait for the final decision. A temporary ban is different: it lifts automatically after 7 to 30 days, and Vinted says it cannot be lifted early unless you show the ban was a mistake.",
+        "The same page confirms what a permanent ban still leaves you: you can log in to contact Vinted about unbanning, and you can withdraw earnings from your Vinted Balance (Profile, then Vinted Balance, then withdrawal). It also warns that withdrawals may not be possible in some situations — including where the ban is due to a risk of fraud as determined by the payment service provider. A permanently banned account cannot be deleted if the ban was for safety reasons."
+      ]
+    },
+    {
+      "heading": "The first hour: what to save before you appeal",
+      "paragraphs": [
+        "Screenshot the moderation message with its timestamp, and note every order that was open or closed in the days before it arrived. Then pull together the evidence for those orders: proof of postage and the drop-off receipt, the shipping label or QR code, tracking history, photos of the item before packing and of the packed parcel, and the in-app conversation — especially anything where the other person asked you to raise an issue.",
+        "Two things not to do. Do not create a second account: the ban message says further accounts will be removed, and having multiple accounts is itself listed by Vinted as a ground for a permanent ban, so a fresh account can close off the appeal you are about to make. And do not open a card dispute or chargeback as your opening move. Vinted's dispute-resolution page asks members to contact Vinted first, and members who charge back report the ban becoming harder to shift — there is a separate guide on how chargebacks interact with a ban if you are already past that point."
+      ]
+    },
+    {
+      "heading": "How to write an appeal a person can actually follow",
+      "paragraphs": [
+        "You get one attempt, so write it as a timeline rather than a plea. Open with the date of the ban notice and the account name. Then the orders: what you bought or sold, what arrived or was sent, the date you raised the issue, and the outcome. Then the labelled evidence — proof of postage, packaging photos, receipts, chat logs. Finish with what you are asking for: a review by a human, not a resubmission to the same check.",
+        "If you reported a problem yourself, say so early and say why. \"I opened an issue on this order because the parcel arrived empty; the seller then raised an issue about my account\" is the kind of sentence a reviewer can check against the order record. If the ban looks like a counterfeit flag, include receipts and labels — members who sent purchase proof report the decision being reversed, though others report the same appeal coming back with the decision standing.",
+        "Vinted allows one appeal, but it does not stop you following up in writing afterwards. Several members report their account restored days later after repeated, calm follow-ups asking for the specific transaction to be identified; others hear nothing. Keep every message factual and dated, and don't open a new account while you wait."
+      ]
+    },
+    {
+      "heading": "Orders still in transit, and the money in your balance",
+      "paragraphs": [
+        "If the ban hit while orders were live, the order side and the money side are separate problems. Members report unshipped orders cancelled and refunded, and buyers refunded without returning anything — the situation covered in our guide on being banned mid-order. Log in and check each order under My orders rather than assuming; Vinted's help page says a permanently banned account can still reach parts of the account, including the balance.",
+        "For the balance itself, try the ordinary withdrawal route first. If the button has gone or support keeps answering \"the decision is final\" without addressing the money, that has its own guide — keep the appeal and the money request as two separate asks."
+      ]
+    },
+    {
+      "heading": "If the appeal comes back \"decision is final\"",
+      "paragraphs": [
+        "Once the appeal is rejected, the routes outside the app are the same ones members use for any moderation decision. Vinted's dispute-resolution page publishes a legal contact address, legal@vinted.co.uk, for specific legal or regulatory issues, and lists the Centre for Effective Dispute Resolution as an external dispute resolution channel if you are dissatisfied with the outcome. Appeals to the moderation decision itself must still go through the in-app link, once, inside six months.",
+        "If you are in the EU or EEA, separate regulator routes are handled by member-state authorities; in the UK the money route usually ends in a formal letter and, if needed, a small claim. Neither is quick or guaranteed to restore the account, but both get a reply."
+      ]
+    },
+    {
+      "heading": "Reducing the odds of a repeat",
+      "paragraphs": [
+        "The bans hardest to appeal are the ones with no evidence attached. Photograph the packed parcel with the label visible before drop-off, keep receipts, and keep disputes inside Vinted's messaging. Answer Vinted's messages: repeatedly ignoring its team's messages is itself a listed reason for a permanent ban. And if you report a problem with an order, keep the photos of what arrived — the report and the ban can end up reviewed together."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why did Vinted ban me for \"illicit activity\" after I reported a scam?",
+      "answer": "Vinted does not say. The message is a single template used for scams, trademark and copyright reports, and multiple accounts, so it never names the item, order or report behind it. Members repeatedly report the ban arriving within hours or days of raising an issue — often after an empty parcel or a dispute — but Vinted publishes no data confirming the link. Document the orders you had open in that period and put them in your appeal."
+    },
+    {
+      "question": "Can Vinted ban you for reporting a scam?",
+      "answer": "Reporting a problem is not listed as a ban reason on Vinted's own blocked-account help page, so reporting alone should not get you banned. What the page does list is \"committing fraud or scamming other members\", and the other party in a dispute can report your account too. Members describe exactly that sequence, which is why the timing looks retaliatory."
+    },
+    {
+      "question": "Where is the appeal link for an \"illicit activity\" ban?",
+      "answer": "It is in the Vinted inbox message or email that contains the official moderation decision. Vinted's help page says you can appeal only once, within six months of that notice, and that you cannot appeal while the account is merely \"under review\" — you have to wait for the final decision."
+    },
+    {
+      "question": "Can I still withdraw my money after being banned for illicit activity?",
+      "answer": "Vinted's help page says a permanently banned account can still log in to withdraw earnings from the Vinted Balance, via Profile, then Vinted Balance. It also warns that withdrawals may not be possible in some situations, including where the ban is due to a risk of fraud as determined by its payment service provider. Try the normal withdrawal first; if it is blocked, keep the money request separate from the ban appeal."
+    },
+    {
+      "question": "Should I make a new Vinted account after an illicit activity ban?",
+      "answer": "No. The ban message states that any further accounts you create will be removed, and having multiple accounts is itself listed by Vinted as a ground for a permanent ban. A new account can also weaken the appeal you are making on the original one."
+    },
+    {
+      "question": "What happens to orders I haven't posted yet?",
+      "answer": "Members report unshipped orders being cancelled and refunded after a ban. Vinted's help page says some account access remains on a permanent ban, so log in and check each order under My orders rather than guessing, and don't post anything that has already been cancelled or refunded."
+    }
+  ]
+}
