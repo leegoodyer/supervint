@@ -39,5 +39,5 @@ export async function GET() {
     if (stored && typeof stored === 'object') cfg = { ...DEFAULTS, ...stored };
   } catch { /* KV unreachable — fall back to defaults */ }
 
-  return NextResponse.json(cfg, { headers: { 'Cache-Control': 'no-store' } });
+  return NextResponse.json(cfg, { headers: { 'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300' } });
 }

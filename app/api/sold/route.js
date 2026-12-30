@@ -179,7 +179,8 @@ export async function GET(request) {
   }
 
   if (ids.length === 0) {
-    return NextResponse.json({ keyword, prefix, days, sales: [], total: 0, avgPrice: null, minPrice: null, maxPrice: null, sampleSize: 0, matchMode });
+    return NextResponse.json({ keyword, prefix, days, sales: [], total: 0, avgPrice: null, minPrice: null, maxPrice: null, sampleSize: 0, matchMode },
+      { headers: { 'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300' } });
   }
 
   // Fetch each item record (bounded).
@@ -216,7 +217,7 @@ export async function GET(request) {
       itemId: r.itemId, title: r.title, price: r.price, currency: r.currency,
       brand: r.brand, size: r.size, soldAt: r.soldAt,
     })),
-  });
+  }, { headers: { 'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300' } });
 }
 
 // DELETE /api/sold — nuke the whole sold DB (used after a classifier bug
