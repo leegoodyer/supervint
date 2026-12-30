@@ -29,11 +29,53 @@ const KEYWORD_MAX = 120;
 const RECENT_TTL = 90 * 24 * 3600; // 90 days of recency index
 
 // Tokens that carry no price signal — never indexed as match terms.
+// MULTI-LANGUAGE (2026-12-30): the sold DB is crowd-sourced across Vinted's
+// EU regions, so titles arrive in FR/DE/ES/IT/NL/PL too. English-only
+// stopwords meant "veste en cuir" indexed "veste"+"cuir" as meaningful terms
+// while "leather jacket" dropped "leather". The list below covers the main
+// Vinted languages so non-English titles tokenize as cleanly as English ones.
 const STOPWORDS = new Set([
+  // en
   'the','a','an','and','or','for','with','new','rare','vintage','original',
   'brand','genuine','authentic','boxed','with','free','uk','size','plus',
   'unisex','mens','womens','kids','boys','girls','used','like','from',
+  // fr
+  'le','la','les','un','une','des','et','ou','pour','avec','neuf','neuve',
+  'nouveau','nouvelle','vintage','taille','homme','femme','fille','garcon',
+  'garçon','pour','avec','comme','rare','authentique','véritable','vraie',
+  // de
+  'der','die','das','ein','eine','und','oder','für','mit','neu','größe',
+  'grosse','grosse','damen','herren','kinder','junge','mädchen','gebraucht',
+  // es
+  'el','la','los','las','un','una','unos','unas','y','o','para','con','nuevo',
+  'nueva','talla','hombre','mujer','niño','niña','usado','como',
+  // it
+  'il','lo','la','i','gli','le','un','una','e','o','per','con','nuovo',
+  'nuova','taglia','uomo','donna','bambino','bambina','usato','come',
+  // nl
+  'de','het','een','en','of','voor','met','nieuw','nieuwe','maat','heer',
+  'dames','kind','jongen','meisje','gebruikt',
+  // pl
+  'i','z','na','do','po','nowy','nowa','nowe','rozmiar','damski','męski',
+  'dziecko','używany','używane',
 ]);
+
+// Reference FX rates to GBP, used ONLY to normalise the crowd-sourced prices
+// into a single currency so a French €10 sale and a UK £10 sale are never
+// averaged as equal. STATIC reference rates (late-2026 ballpark) — not live
+// FX, refresh periodically. Unknown currencies are treated as GBP (1.0).
+const FX_TO_GBP = {
+  GBP: 1.0, EUR: 0.83, USD: 0.79, PLN: 0.19, SEK: 0.073, DKK: 0.11,
+  CZK: 0.034, CHF: 0.89, NOK: 0.073, RON: 0.17, HUF: 0.0022, CAD: 0.57,
+  AUD: 0.51, BGN: 0.42, ISK: 0.0057,
+};
+
+function toGbp(price, currency) {
+  const rate = FX_TO_GBP[String(currency || 'GBP').toUpperCase()] ?? 1.0;
+  const n = Number(price);
+  if (!Number.isFinite(n)) return null;
+  return Math.round(n * rate * 100) / 100;
+}
 
 // Normalize a title/query into significant search tokens. Numbers and
 // identifiers (set numbers like "2-1B", "42115", "175/151") are kept intact
@@ -189,7 +231,13 @@ export async function GET(request) {
 
   // Filter to the requested window + collect stats.
   const inWindow = records.filter(r => r.soldAt >= since);
-  const prices = inWindow.map(r => Number(r.price)).filter(Number.isFinite);
+  // Currency-normalise to GBP (2026-12-30): the DB is crowd-sourced across
+  // regions, so prices arrive in EUR/GBP/PLN/etc. Averaging raw prices would
+  // treat €10 and £10 as equal. Aggregate in GBP; keep the native currency on
+  // each sale row so the UI can show "€10" next to a "£8.30 (approx)".
+  const pricesGbp = inWindow
+    .map(r => toGbp(r.price, r.currency))
+    .filter(n => n !== null);
 
   inWindow.sort((a, b) => b.soldAt - a.soldAt);
 
@@ -199,8 +247,8 @@ export async function GET(request) {
   // misleading. Exact matches show the mean from as few as ONE sale for now
   // (Lee: "leave it as one for the moment so it has something") — revisit
   // once the sold DB has enough repeat sales per item.
-  const avg = (matchMode === 'exact' && prices.length > 0)
-    ? Math.round((prices.reduce((a, b) => a + b, 0) / prices.length) * 100) / 100
+  const avg = (matchMode === 'exact' && pricesGbp.length > 0)
+    ? Math.round((pricesGbp.reduce((a, b) => a + b, 0) / pricesGbp.length) * 100) / 100
     : null;
 
   return NextResponse.json({
@@ -210,9 +258,10 @@ export async function GET(request) {
     total,
     matchMode,
     avgPrice: avg,
-    minPrice: (matchMode === 'exact' && prices.length) ? Math.min(...prices) : null,
-    maxPrice: (matchMode === 'exact' && prices.length) ? Math.max(...prices) : null,
-    sampleSize: prices.length,
+    minPrice: (matchMode === 'exact' && pricesGbp.length) ? Math.min(...pricesGbp) : null,
+    maxPrice: (matchMode === 'exact' && pricesGbp.length) ? Math.max(...pricesGbp) : null,
+    sampleSize: pricesGbp.length,
+    currency: 'GBP',
     sales: inWindow.slice(0, limit).map(r => ({
       itemId: r.itemId, title: r.title, price: r.price, currency: r.currency,
       brand: r.brand, size: r.size, soldAt: r.soldAt,
