@@ -1,0 +1,94 @@
+{
+  "title": "\"Counterfeit Postage\" on a Vinted Label — USPS Flagged Your Parcel, Now What?",
+  "intro": "If USPS tracking says your Vinted parcel was shipped with counterfeit postage, the parcel is gone: under USPS rules an item bearing counterfeit postage is treated as abandoned and disposed of at the Postal Service's discretion. It is not a delay and it does not come back. Most of the members hitting this did not use a fake stamp — they used a prepaid label Vinted generated, and the flag landed days or weeks later. Here is what the status means, why it keeps appearing on Vinted labels, and what sellers and buyers can do about the money.",
+  "meta_description": "Tracking says your Vinted parcel was shipped with counterfeit postage, even though the label came from Vinted. What the USPS status means, why cancelled labels keep showing it, and how sellers and buyers claim their money back.",
+  "date_published": "2026-12-30",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine listings appear",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "What \"counterfeit postage\" on USPS tracking actually means",
+      "paragraphs": [
+        "The message members quote from their tracking pages reads: \"This package was shipped with counterfeit postage. Please contact the merchant or seller with any questions.\" It appears on the USPS tracking page and in Informed Delivery notices, sometimes after the parcel has already been scanned at a post office.",
+        "USPS's Domestic Mail Manual (section 604) defines counterfeit postage as any marking created without Postal Service authorisation that represents valid postage has been paid, and says items bearing it \"will be considered abandoned and will be disposed of at the discretion of the Postal Service.\"",
+        "So this is not a scan error and not a hold. There is no release fee, no redelivery, no return to sender. Members who went to their post office report being told anything marked counterfeit goes to the postmaster, with no way to get the item back — one seller described being out of the sale and the items while the buyer was refunded."
+      ]
+    },
+    {
+      "heading": "Why the flag keeps landing on labels Vinted generated",
+      "paragraphs": [
+        "The same story keeps appearing on r/vinted, r/VintedUS, r/VintedAdvice and the US Facebook Vinted groups, in posts like \"Counterfeit Postage.... This label came from the Vinted site\" and \"My local post office told me the shipping label Vinted created for one of my packages was counterfeit\".",
+        "The pattern that recurs in the replies is cancellation. One seller posting about 60 parcels in a few days saw two numbers flagged in a USPS Informed Delivery email and edited their own post once they worked it out: both belonged to orders they had cancelled after printing the label, because the parcel turned out heavier than the postage covered, and never dropped off. A second member confirmed the same with their first cancelled order; a third said the flagged numbers matched nothing they had posted or bought.",
+        "The explanation those members land on is that cancelling an order voids its label, so the barcode is dead and the number either defaults to that status or gets recycled. That is a theory from people comparing numbers, not something Vinted or USPS has published. What is documented is when labels stop being valid: Vinted says sellers have 5 business days to send, with an optional 3 or 5-day extension if the buyer accepts, and that orders cancel automatically if not sent by then. Its tracking help adds that if tracking does not appear within 4 business days of pressing \"I confirm that I've sent this order\", the order cancels automatically — a label printed and never made a live shipment. That is why sellers in these threads are often pointing at a label they never used."
+      ]
+    },
+    {
+      "heading": "The other cause: counterfeit stamps sold as listings",
+      "paragraphs": [
+        "There is a genuine counterfeiting problem too. The Postal Inspection Service warns that stamps sold in bulk at 20 to 50 percent of face value are almost certainly counterfeit, and that fake stamps are sold on social marketplaces and e-commerce sites.",
+        "Members report counterfeit USPS stamps listed on Vinted and staying up after reports, and UK members describe the same with Royal Mail stamps. Vinted's rules allow only \"unused, valid stamps\" and prohibit counterfeits, though people in the threads say reports did not clear them. Post with stamps like these and you get the outcome above with no refund route — which is why USPS says to buy from USPS or an Approved Postal Provider."
+      ]
+    },
+    {
+      "heading": "If you're the seller: what to do now",
+      "paragraphs": [
+        "Do not refund the buyer privately and do not cancel in a panic — the order is what Vinted will look at, and the tracking status is your evidence. Gather the label PDF Vinted generated, the order and tracking numbers, a screenshot of the tracking page, any Informed Delivery notice, your drop-off receipt and photos of the parcel with the label visible. Then contact Vinted from the order or the Help Centre, say the label was generated by Vinted, attach it, and quote the tracking status.",
+        "Ask directly about seller compensation. Vinted's published scheme, \"Compensation for sellers when shipping with integrated labels\", pays where the package went with a Vinted-generated prepaid label, was packed properly, and the provider confirmed the loss or damage. It lists up to 100 USD per package for USPS and FedEx, and says that without a Vinted-generated label you have to approach the provider yourself.",
+        "Be realistic about the weak point. That scheme is written for parcels a carrier confirms are lost or damaged, and a seizure is a different status. Members report Vinted telling them to go back to the post office, which gets them nowhere. Put the request in writing anyway, keep the thread, and if it stalls, Vinted's dispute contacts page lists legal@vinted.com for legal or regulatory issues.",
+        "You can also report the seizure. The Postal Inspection Service says reports about packages seized for unpaid postage go to the USPS Package Fraud Prevention Team, and suspected counterfeit stamps or labels go through its Counterfeit Postage Reporting System at uspis.gov/report, choosing the Counterfeit Postage option — live since 26 September 2025."
+      ]
+    },
+    {
+      "heading": "How to protect your next order",
+      "paragraphs": [
+        "Never post with a label belonging to a cancelled or dead order, and never re-use a printed label, a screenshot of one, or a label from a previous sale of the same item. If an order has to be cancelled — wrong weight, wrong size, buyer asked — cancel it first and bin the label.",
+        "Ship inside the deadline. Five business days is the default and the 3 or 5-day extension only counts once the buyer accepts it; miss it and Vinted cancels the order automatically. If tracking has not appeared within 48 hours of posting, press \"I confirm that I've sent this order\" in the conversation. If it is still missing 4 business days after that, the order cancels itself, so contact Vinted before then with photos of the parcel showing the label and your proof of shipping.",
+        "Keep the label PDF until the order completes — if a flag appears later, it is the only thing proving the postage came from Vinted and not from a stamp seller. On stamps: buy from USPS or an Approved Postal Provider, or just use the prepaid label."
+      ]
+    },
+    {
+      "heading": "If you're the buyer: don't wait for the parcel",
+      "paragraphs": [
+        "It is not coming. A parcel flagged for counterfeit postage is treated as abandoned, so waiting for a late delivery only burns your refund window.",
+        "Vinted gives buyers 2 calendar days from the notification that the order should have been delivered to press \"I have an issue\" and request a refund, and says that if nothing is reported in that time — or if you press \"Everything is OK\" — the payment goes to the seller and Vinted can no longer help. Open the issue, attach the tracking screenshot showing the status, and say the parcel will not be delivered; the order is suspended while the claim is resolved. Never accept a refund or payment outside Vinted — anything paid off-platform is not covered.",
+        "If what you bought was a lot of stamps rather than an item, treat them as suspect — the discount is the giveaway — and report the listing."
+      ]
+    },
+    {
+      "heading": "Is your account at risk?",
+      "paragraphs": [
+        "Members report that Vinted's rules allow listings and accounts to be restricted or terminated over counterfeit postage. Keep it in proportion: its \"What you can sell on Vinted\" page bans counterfeit items and permits only unused, valid stamps, and a counterfeit status on a label Vinted itself issued is not evidence that you posted with fake postage.",
+        "If you do get a moderation message, the appeal link is in the Vinted inbox message or email; appeals must be made within six months of the decision and a decision can only be appealed once. Attach the label, the order and the tracking screenshot."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does \"counterfeit postage\" mean on Vinted tracking?",
+      "answer": "It is a USPS status, not a Vinted one. USPS defines counterfeit postage as any marking printed or applied without its authorisation that claims valid postage has been paid. Items found in the mail bearing it are treated as abandoned and disposed of at the Postal Service's discretion, so the parcel will not be delivered or returned."
+    },
+    {
+      "question": "The label came from Vinted — how can it be counterfeit postage?",
+      "answer": "Members whose parcels were flagged have repeatedly traced the tracking numbers back to orders cancelled after the label was printed, including labels never dropped off. The theory in those threads is that cancelling voids the label and the number later shows that status. Neither USPS nor Vinted has published an explanation, so treat it as a reported pattern rather than an official answer."
+    },
+    {
+      "question": "Will USPS return my parcel after flagging it as counterfeit postage?",
+      "answer": "No. USPS's manual says items with counterfeit postage are considered abandoned and disposed of at its discretion, and members who asked at their post office report being told anything marked counterfeit goes to the postmaster with no way to retrieve it."
+    },
+    {
+      "question": "Can I get compensated by Vinted if my parcel is seized for counterfeit postage?",
+      "answer": "Ask, but expect a fight. Vinted's seller compensation scheme requires a Vinted-generated prepaid label, proper packing and the shipping provider confirming the loss or damage, and lists up to 100 USD per package for USPS. A seizure is not a standard lost-parcel confirmation, and members report being sent back to the post office. Vinted's dispute contacts page lists legal@vinted.com for legal or regulatory issues."
+    },
+    {
+      "question": "Where do I report counterfeit stamps being sold on Vinted?",
+      "answer": "Report the listing in the app, and report it to the US Postal Inspection Service through its Counterfeit Postage Reporting System at uspis.gov/report, choosing the Counterfeit Postage option. Reports about packages seized for unpaid postage go to the USPS Package Fraud Prevention Team."
+    },
+    {
+      "question": "As a buyer, do I still get refunded if the tracking says counterfeit postage?",
+      "answer": "Yes, if you act in time. Press \"I have an issue\" and request a refund within 2 calendar days of Vinted telling you the order should have been delivered, attach the tracking screenshot, and do not press \"Everything is OK\" — after that window the payment goes to the seller and Vinted says it can no longer help."
+    }
+  ]
+}
