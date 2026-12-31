@@ -35,8 +35,11 @@ export async function GET(request) {
       // When did the DB cross N items? ?growth=1&cross=20000 → soldAt of the
       // item at rank (total - N) in the ascending-by-soldAt zset.
       const crossN = parseInt(sp.get('cross') || '0', 10);
-      if (crossN > 0 && total > crossN) {
-        const rank = total - crossN; // 0-based index of the N-th oldest
+      if (crossN > 0 && total >= crossN) {
+        // 0-based index of the crossN-th item in ascending soldAt order — the
+        // item that brought the DB to crossN. (Was total-crossN: that ranked
+        // from the wrong end and returned the crossN-th NEWEST.)
+        const rank = crossN - 1;
         const hit = await kv.zrange('sv:sold:recent', rank, rank, { withScores: true });
         // upstash returns a flat pair: ["member", score]
         let score = null;
