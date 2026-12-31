@@ -20,6 +20,21 @@ export async function GET(request) {
   // Distinct sold item count = cardinality of the recency zset.
   const total = await kv.zcard('sv:sold:recent');
 
+  // ?growth=1 → how many items entered the DB in each recent window (zset score
+  // is soldAt in ms). Cheap ZCOUNTs, no scans.
+  let growth = null;
+  const { searchParams: sp } = new URL(request.url);
+  if (sp.get('growth') === '1') {
+    try {
+      const now = Date.now();
+      const buckets = { h1: 1, h3: 3, h6: 6, h12: 12, h24: 24, h48: 48, d7: 168 };
+      growth = {};
+      for (const [k, hrs] of Object.entries(buckets)) {
+        growth[k] = await kv.zcount('sv:sold:recent', now - hrs * 3600 * 1000, now);
+      }
+    } catch (e) { growth = { error: String(e?.message || e).slice(0, 120) }; }
+  }
+
   // Probe/junk scan: sample titles from the lexicographic titles zset.
   const probes = [];
   try {
@@ -63,5 +78,5 @@ export async function GET(request) {
     }
   }
 
-  return NextResponse.json({ ok: true, total, probeCount: probes.length, probes: probes.slice(0, 20), ...(topReporters ? { topReporters } : {}) });
+  return NextResponse.json({ ok: true, total, probeCount: probes.length, probes: probes.slice(0, 20), ...(growth ? { growth } : {}), ...(topReporters ? { topReporters } : {}) });
 }
