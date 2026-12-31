@@ -282,6 +282,56 @@ purged).
   that banner automatically when behind latest-version). Revisit if users
   report not seeing the new features — they may need a manual update nudge.
 
+## Competitive Landscape + Sold-Price Strategy (2026-12-30)
+
+### THE SITUATION: Supervint is NOT alone anymore
+Competitors exist now (most matured after Supervint's June 2026 start). Full
+intel saved below. The market splits into two camps — all sell ASKING-price
+proxies, none has EXACT final prices:
+
+| Tool | Price | Method | User signal |
+|---|---|---|---|
+| Comps/Swanum (swanum.com/comps) | free beta → $12-29 | tracks until "Sold" page, 7 countries | API + MCP server |
+| VintAnalytics | free → $30 | 24/7 crawl, 26 countries | claims 6.3M sales/60d |
+| Resell Pro | €1 trial → €29 | 2B items, 23 markets | 4.8★, 2000+ users |
+| ResellTrack | €24-79 | niche scoring | — |
+| Resale IQ | €9-49 | "most-to-pay" per item, 5 EU markets | — |
+| VintyTrack | — | re-reads hourly | — |
+| V-Hive | free | UK Chrome ext overlay | — |
+
+### THE MOAT (confirmed by competitors' own docs)
+EXACT final sold prices are IMPOSSIBLE server-side. ScrapeBadger's docs say it
+verbatim: "price.amount is the seller's asking price... The realised sale price
+is not present anywhere in Vinted's public payload, so we cannot expose it."
+Every competitor sells asking-price GUESSES. Supervint's harvest reads the
+user's OWN sold orders = the REAL final number. That's the one asset none of
+them can copy.
+
+### THE CRACK: Vinted Pro Integrations API (pro.svc.vinted.com)
+Official API, `ITEM_SOLD` webhook + orders API returns "sold items + shipment
+labels" — exact own-sale data via legitimate API, NOT scraping. BUT allowlisted
+to Vinted Pro businesses only (manual grant, 500-item slot limit).
+
+⚠️ LEE'S HARD RULE (2026-12-30): DO NOT use the wife's Vinted account for
+anything — not the Pro API, not a test harvest, NOTHING. IP-ban on her Pro
+business would be catastrophic. The harvest stays extension-side (user's own
+consent on their own machine), NEVER her account.
+
+### STRATEGY (Lee's call — two-tier moat)
+1. **Free/cheap tier** = server-side crawl of asking prices + sold-detection
+   (`is_closed && !can_buy && !is_hidden && !is_reserved` — ScrapeBadger's
+   public truth table). Matches competitors, undercuts on price.
+2. **Premium "exact prices" tier** = the harvest (extension) = the differentiator.
+Combine: broad fuzzy data (free/cheap) + exact sold data (premium).
+Positioning: "everyone shows what people ASKED; Supervint shows what they GOT."
+
+### Server-side sold-detection truth table (from ScrapeBadger docs, public):
+Active=200 is_closed:false can_buy:true. Sold=200 is_closed:true can_buy:false
+is_hidden:false is_reserved:false. Hidden-by-seller=is_hidden:true. Reserved=
+is_reserved:true. Deleted/withdrawn=404. A listing disappearing WITHOUT the
+"Sold" flag (deleted/hidden) is NEVER a sale. Realised price is NEVER in the
+public payload — asking price only.
+
 ## Known Pending Items
 - **TIER GATE (Lee, 2026-08-17)**: tier limits LOCKED (see brain/PROJECT-NOTES
   tiers section) but **DO NOT deploy the tier limit changes until the newest

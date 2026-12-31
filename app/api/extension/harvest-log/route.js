@@ -24,7 +24,9 @@ const kv = Redis.fromEnv();
 
 const PREFIX = 'sv:harvest:entry:';
 const ZSET   = 'sv:harvest:recent';
+const SUCCESS_ZSET = 'sv:harvest:success';   // permanent (90d) index of rows with harvested > 0
 const MAX    = 50;
+const MAX_SUCCESS = 100;
 
 export async function POST(request) {
   let body;
@@ -44,6 +46,14 @@ export async function POST(request) {
   await kv.set(key, JSON.stringify(entry), { ex: 90 * 24 * 3600 });
   // Index the key in the recency zset so GET never has to key-scan.
   await kv.zadd(ZSET, { score: entry.ts, member: key });
+  // 2026-12-31: SUCCESSFUL rows are also indexed separately. The recent-50
+  // window gets flooded by retry spam (~50 entries / 8 min), so a genuine
+  // harvested>0 row is buried within minutes and watchers never see it.
+  // This zset keeps them for the full 90d TTL, trimmed to MAX_SUCCESS.
+  if (harvested > 0) {
+    await kv.zadd(SUCCESS_ZSET, { score: entry.ts, member: key });
+    await kv.zremrangebyrank(SUCCESS_ZSET, 0, -MAX_SUCCESS - 1);
+  }
 
   return NextResponse.json({ ok: true });
 }
@@ -75,5 +85,26 @@ export async function GET() {
     return NextResponse.json({ ok: true, entries: [], error: String(err?.message || err).slice(0, 120) });
   }
 
-  return NextResponse.json({ ok: true, entries });
+  return NextResponse.json({ ok: true, entries, successes: await readSuccesses() });
+}
+
+// Successful harvest rows (harvested > 0), independent of the noisy recent-50
+// window. Newest-first. Bounded to MAX_SUCCESS.
+async function readSuccesses() {
+  try {
+    const size = await kv.zcard(SUCCESS_ZSET);
+    if (!size) return [];
+    const start = Math.max(0, size - MAX_SUCCESS);
+    const members = (await kv.zrange(SUCCESS_ZSET, start, size - 1)).reverse();
+    const raws = members.length ? await kv.mget(...members) : [];
+    return raws
+      .map(r => {
+        if (!r) return null;
+        if (typeof r === 'string') { try { return JSON.parse(r); } catch { return null; } }
+        return r;
+      })
+      .filter(Boolean);
+  } catch {
+    return [];
+  }
 }
