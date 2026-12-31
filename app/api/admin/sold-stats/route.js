@@ -27,7 +27,7 @@ export async function GET(request) {
   if (sp.get('growth') === '1') {
     try {
       const now = Date.now();
-      const buckets = { h1: 1, h3: 3, h6: 6, h12: 12, h24: 24, h48: 48, d7: 168 };
+      const buckets = { h1: 1, h3: 3, h6: 6, h12: 12, h24: 24, h48: 48, d7: 168, d14: 336, d30: 720, d60: 1440 };
       growth = {};
       for (const [k, hrs] of Object.entries(buckets)) {
         growth[k] = await kv.zcount('sv:sold:recent', now - hrs * 3600 * 1000, now);
