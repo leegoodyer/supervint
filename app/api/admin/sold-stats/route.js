@@ -38,8 +38,14 @@ export async function GET(request) {
       if (crossN > 0 && total > crossN) {
         const rank = total - crossN; // 0-based index of the N-th oldest
         const hit = await kv.zrange('sv:sold:recent', rank, rank, { withScores: true });
-        growth.crossRaw = JSON.stringify(hit).slice(0, 200);
-        growth.crossedAt = hit?.[0]?.score ? new Date(Number(hit[0].score)).toISOString() : null;
+        // upstash returns a flat pair: ["member", score]
+        let score = null;
+        if (Array.isArray(hit) && hit.length >= 2 && (typeof hit[0] === 'string' || typeof hit[0] === 'number')) {
+          score = Number(hit[1]);
+        } else if (Array.isArray(hit) && hit[0] && typeof hit[0] === 'object' && hit[0].score != null) {
+          score = Number(hit[0].score);
+        }
+        growth.crossedAt = score ? new Date(score).toISOString() : null;
       }
     } catch (e) { growth = { error: String(e?.message || e).slice(0, 120) }; }
   }
