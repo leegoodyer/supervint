@@ -38,6 +38,7 @@ export async function GET(request) {
       if (crossN > 0 && total > crossN) {
         const rank = total - crossN; // 0-based index of the N-th oldest
         const hit = await kv.zrange('sv:sold:recent', rank, rank, { withScores: true });
+        growth.crossRaw = JSON.stringify(hit).slice(0, 200);
         growth.crossedAt = hit?.[0]?.score ? new Date(Number(hit[0].score)).toISOString() : null;
       }
     } catch (e) { growth = { error: String(e?.message || e).slice(0, 120) }; }
