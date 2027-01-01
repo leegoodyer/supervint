@@ -1,0 +1,99 @@
+{
+  "title": "Vinted Logged Me Out and Says My Email or Password Is Incorrect — How to Get Back In",
+  "intro": "Being logged out of Vinted and then told your email or password is incorrect is one of the most repetitive complaints on r/vinted and r/vintedUK, and almost nobody posting about it has actually forgotten their password. Vinted's own login help page (Help Centre article 104, \"I can't log in to my account\") tells you to rule out three things first: a phone number that needs verifying, an account locked for suspicious activity, or an account that has been banned. If none of those applies, it is a login-route problem: how you originally registered, or whether the password reset email is reaching you. Here is the order to work through it.",
+  "meta_description": "Vinted logged you out and now says your email or password is incorrect, and the reset email never arrives? What Vinted's own login help page says to check first, and the route that gets you back in.",
+  "date_published": "2027-01-01",
+  "author": "Supervint Team",
+  "pillar_page": "/help",
+  "pillar_page_anchor_text": "Visit the Supervint Help Hub",
+  "cta_text": "Get alerted the moment genuine items are listed",
+  "cta_href": "/#pricing",
+  "body": [
+    {
+      "heading": "First: is everyone logged out, or just you?",
+      "paragraphs": [
+        "Vinted has repeated episodes where a wave of users are logged out at once. One r/vintedUK outage thread filled with replies saying the same thing — logged out, can't log back in — and several people said they had assumed they were banned.",
+        "If others are posting about the same thing on the same day, your account is almost certainly fine. Force-close the app, update it, try again later. Do not fire off password resets in a loop, and do not open a new account while the platform is wobbling."
+      ]
+    },
+    {
+      "heading": "Vinted's three explanations for \"email or password is incorrect\"",
+      "paragraphs": [
+        "Vinted's login help page lists these first: your phone number may need verifying; your account may be locked due to suspicious activity, in which case you must confirm ownership to unlock it; or your account might be banned. Vinted says it will always inform you if your account is banned and what you can do next.",
+        "The catch, repeated through these threads: the ban notice lands in your Vinted inbox — the one place you cannot open. The clues instead are emails saying orders you placed were cancelled and refunded, and a profile other people can still see. If Vinted has cancelled live orders by email, treat this as a possible suspension and aim to get back in to read the message and use the appeal button inside it.",
+        "One user only found out that way: support sent a manual password reset link, they got in, and the account turned out to be banned, flagged for suspected counterfeit activity over an ordinary high-street dress. They could then appeal. Being told \"email or password is incorrect\" tells you nothing about which of Vinted's three reasons applies — only getting inside, or getting a straight answer from support, does."
+      ]
+    },
+    {
+      "heading": "Did you sign up with Apple, Google or Facebook? You may never have had a password",
+      "paragraphs": [
+        "This is the most common hidden cause. If you tapped Continue with Apple, Google or Facebook when you registered, there may be no Vinted password at all — typing your usual one then correctly produces \"incorrect\". Vinted's page says to try each login method you might have used, and to enter the email address you registered with instead of your username.",
+        "Apple ID is where people get stuck. If you chose Hide My Email at sign-up, Vinted only knows the Apple relay address, so your normal address and password will not match. Press Continue with Apple and make sure it is the Apple ID linked to the account; if you see a Registration failed error, Vinted says to press Continue with Apple again. An established account on r/vintedUK with Hide My Email was logged out and found the Apple and Google buttons only offered to create a new account, so try Forgotten your password first — Vinted says you can use the email linked to your Apple ID to set one."
+      ]
+    },
+    {
+      "heading": "Why the password reset email never arrives",
+      "paragraphs": [
+        "Vinted's advice is short: check spam or junk, then press Contact us. But the threads show a sharper pattern — the reset code never arrives while Vinted's other emails, buyer messages and order notices, land in the same inbox at the same moment.",
+        "Usually one of three things: the account is registered to a different address than you are typing (or an Apple relay address you cannot read); the address is an old one you have lost access to, which is how some users end up with a balance stuck; or the request simply is not being sent. Work out which inbox Vinted is emailing — the one buyer messages arrive at — and if the reset link will not come there, go to the next step.",
+        "If the address itself is the problem — an old email you can no longer open, or an Apple relay address you cannot read — Vinted's page treats that as a Contact us case rather than a reset case: it names \"can't access the email address you signed up with\" as a reason to press the button. State the address you registered with clearly in the ticket, and the phone number on the account while you are at it.",
+        "Users have also reported the reset link arriving but opening a page that still says wrong password. If that happens, don't keep clicking it — try again later, and use the sign-in method you originally registered with in the meantime."
+      ]
+    },
+    {
+      "heading": "How to reach a human when you can't log in",
+      "paragraphs": [
+        "Vinted's login help page — vinted.com/help/104-i-cant-log-in-to-my-account — ends with a Contact us button. Its own wording says to use it if you cannot access the email you signed up with, have not received the reset email, or still cannot log in after those steps. Open it in a browser, read to the bottom, press Contact us and pick the option that matches your case.",
+        "Send one ticket: the email address you registered with, the phone number on the account, and what you can still see from outside — buyer messages arriving, orders in progress, your profile still visible. Don't resend it; users who do are told it clogs the system and slows replies. There is no live chat while locked out, because the in-app chat sits inside the account you cannot open. Support can send a manual reset link, and several users got back in that way. One member who had never received Vinted emails at all followed the identity steps shown on the help pages instead — sending a photo — and said it was done pretty quick."
+      ]
+    },
+    {
+      "heading": "Don't make a new account while you're locked out",
+      "paragraphs": [
+        "One locked-out seller tried opening a second account just to message buyers. It hung on a loading screen, and at the phone number step Vinted said the number already existed on another account and could not be used twice. Accounts are tied to a phone number, so this is not a workaround.",
+        "It also does not recover your inbox, orders or balance, and a second account while the first is suspended can make an appeal harder. Ignore anyone who messages offering to recover the account for a fee — the help page route is free."
+      ]
+    },
+    {
+      "heading": "What is happening to your orders and money meanwhile",
+      "paragraphs": [
+        "Your profile does not vanish while you are locked out — other people confirm it is still visible, and items already posted keep moving on the normal delivery timer. What you lose is labelling anything awaiting postage, replying to buyers, opening a dispute, and withdrawing your balance or seeing what is pending.",
+        "The damage is usually timing: a buyer messages, gets no reply, and waits or opens a case. One clear ticket the same day beats several spread out. And if the lockout is a ban, some users report the inbox only shows Vinted's own messages until the appeal is resolved.",
+        "If the lockout was an outage wave rather than anything about your account, expect newly created listings to sit on Processing for a while once you are back in — users in the outage thread reported exactly that, with several listings still stuck after they regained access."
+      ]
+    },
+    {
+      "heading": "What to do once you're back in",
+      "paragraphs": [
+        "Set a password even if you normally use Apple or Google, so a broken social login cannot lock you out again. Vinted notes that social-registered accounts may not have one until you create it.",
+        "Check the email address on the account is one you can open today — an address you have lost is the difference between a five-minute reset and a support ticket with a balance behind it. If you get in and find the account banned or locked, read the inbox message in full and use the appeal button inside it rather than starting a fresh complaint."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does Vinted say my email or password is incorrect when I know it's right?",
+      "answer": "The problem is often not the password. Vinted's help page says to check whether your account needs phone verification, is locked for suspicious activity, or has been banned — all three produce the same \"incorrect\" error. If none applies, check you are using the login method you registered with; Apple, Google and Facebook sign-ups may never have had a Vinted password."
+    },
+    {
+      "question": "Why am I not getting the Vinted password reset email?",
+      "answer": "Vinted says check spam or junk first. Then check which address the account is registered to — the inbox Vinted's buyer messages and order emails arrive at. If you signed up with Apple and chose Hide My Email, it is the Apple relay address. If nothing comes to an inbox you can open, use Contact us at the bottom of Vinted's login help page (help/104)."
+    },
+    {
+      "question": "I signed up with Apple ID and now can't log back in — what do I do?",
+      "answer": "Press Continue with Apple instead of typing an email and password, and make sure it is the Apple ID linked to your Vinted account. If you see Registration failed, press Continue with Apple again. With Hide My Email, your regular address and password may not work. Try Forgotten your password using the email linked to your Apple ID, or Contact us at the bottom of help/104."
+    },
+    {
+      "question": "Does being logged out mean I'm banned?",
+      "answer": "Not usually. Vinted has outage waves where many users are logged out at once — if others are posting about it that day, wait it out. A stronger clue is email: if Vinted has cancelled and refunded your live orders, treat it as a possible suspension and get back in via a password reset or Contact us to read the message and appeal."
+    },
+    {
+      "question": "Can I just make a new Vinted account while I'm locked out?",
+      "answer": "No. Accounts are tied to a phone number, and users who tried report sign-up hanging or the number being rejected as already in use. It does not recover your inbox, orders or balance, and a second account while the first is suspended can make an appeal harder."
+    },
+    {
+      "question": "How do I contact Vinted if I can't log in?",
+      "answer": "Open vinted.com/help/104-i-cant-log-in-to-my-account in a browser, scroll to the bottom and press Contact us. Send one ticket with the email address and phone number on the account, and don't resubmit — users are told that clogs the system and slows replies."
+    }
+  ]
+}
