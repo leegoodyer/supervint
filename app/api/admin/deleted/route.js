@@ -12,7 +12,15 @@ export async function GET() {
     return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
   }
 
-  const keys = await kv.keys('sv:deleted:*');
+  // 2027-01-01: kv.keys() is disabled by Upstash (total keys too large) —
+  // this route has been 500ing. Use SCAN instead, same pattern as admin/users.
+  const keys = [];
+  let cursor = '0';
+  do {
+    const [nextCursor, batch] = await kv.scan(cursor, { match: 'sv:deleted:*', count: 100 });
+    cursor = nextCursor;
+    keys.push(...batch);
+  } while (String(cursor) !== '0');
 
   if (keys.length === 0) {
     return NextResponse.json({ deleted: [] });
